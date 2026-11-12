@@ -8,6 +8,9 @@ import gccVsStaffAugmentationIndiaDecisionGuide from "./blog/gcc-vs-staff-augmen
 import whatTransfersWhenGccOwnershipMovesToYou from "./blog/what-transfers-when-gcc-ownership-moves-to-you";
 import gccBotVendorVettingChecklist from "./blog/gcc-bot-vendor-vetting-checklist";
 import hireDedicatedDevelopersWhoTakeOwnership from "./blog/hire-dedicated-developers-who-take-ownership";
+import whatAddingRemoteEngineerLooksLikeFirstTwoWeeks from "./blog/what-adding-remote-engineer-looks-like-first-two-weeks";
+import augmentingVsReplacingDedicatedRemoteDeveloper from "./blog/augmenting-vs-replacing-dedicated-remote-developer";
+import first30DaysWithNewDedicatedEngineer from "./blog/first-30-days-with-new-dedicated-engineer";
 import howLongDoesItTakeToBuildAGccInIndia from "./blog/how-long-does-it-take-to-build-a-gcc-in-india";
 import howToUseOnyxEnterpriseMaximumBenefit from "./blog/how-to-use-onyx-enterprise-maximum-benefit";
 import selfHostedVsSaasAiSearchEnterpriseHrData from "./blog/self-hosted-vs-saas-ai-search-enterprise-hr-data";
@@ -143,4 +146,7 @@ export const blogPosts: BlogPost[] = [
   gccBotVendorVettingChecklist,
   howLongDoesItTakeToBuildAGccInIndia,
   hireDedicatedDevelopersWhoTakeOwnership,
+  whatAddingRemoteEngineerLooksLikeFirstTwoWeeks,
+  augmentingVsReplacingDedicatedRemoteDeveloper,
+  first30DaysWithNewDedicatedEngineer,
 ];
