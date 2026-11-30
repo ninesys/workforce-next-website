@@ -11,23 +11,25 @@ import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
-  title: "AI Automation for Healthcare Companies",
+  title: "Engineering Teams for Healthcare Software Companies",
   description:
-    "We build AI agents and workflow automation for healthcare founders: prior auth, clinical documentation, patient communication, and EHR integration. HIPAA-aware engineers.",
+    "Dedicated engineers and QA testers for healthcare software companies. Web, mobile, AI, and device integration. HIPAA-aware. Ship faster without rebuilding your team.",
   keywords: [
+    "engineering teams for healthcare software companies",
+    "dedicated engineers healthcare",
+    "healthcare software development team",
+    "hipaa compliant app development",
+    "ehr software development",
+    "healthcare mobile app development",
     "ai automation for healthcare",
     "healthcare workflow automation",
-    "ai implementation healthcare",
-    "prior auth automation ai",
-    "clinical documentation ai",
-    "healthcare ai agents",
   ],
   openGraph: {
     ...ogDefaults("/industries/healthcare/"),
-    images: [ogImageUrl("AI Automation for Healthcare")],
-    title: "AI Automation for Healthcare Companies",
+    images: [ogImageUrl("Engineering Teams for Healthcare Software Companies")],
+    title: "Engineering Teams for Healthcare Software Companies",
     description:
-      "AI agents and workflow automation for healthcare founders: prior auth, clinical documentation, patient communication, and EHR integration.",
+      "Dedicated engineers and QA testers for healthcare software companies. Web, mobile, AI, EHR integration, and device communication. HIPAA-aware from day one.",
   },
   alternates: { canonical: "https://wfnext.com/industries/healthcare/" },
 };
@@ -71,10 +73,12 @@ const howWeWork = [
 ];
 
 const engineerTypes = [
-  "Full-stack engineers with FHIR and HL7 integration experience",
-  "Python and FastAPI backend developers for data pipelines and APIs",
-  "AI and ML engineers for NLP, document processing, and clinical NLP",
-  "QA engineers experienced with regulated software and compliance testing",
+  "Web and infrastructure engineers for cloud-hosted healthcare platforms",
+  "Full-stack product engineers for web and mobile healthcare applications",
+  "Mobile engineers (React Native, Flutter) for patient and clinician apps",
+  "AI and ML engineers for clinical NLP, document processing, and automation",
+  "Full-stack engineers with FHIR, HL7, and EHR integration experience",
+  "QA engineers experienced with regulated software and HIPAA compliance testing",
 ];
 
 const faqItems: FAQ[] = [
@@ -155,12 +159,13 @@ export default function HealthcarePage() {
             HEALTHCARE
           </Badge>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-dark-900 dark:text-dark-50 leading-tight">
-            Automate the Paperwork. Keep the Care Human.
+            Engineering Teams for Healthcare Software Companies
           </h1>
           <p className="mt-4 text-lg text-dark-700 dark:text-dark-200 max-w-2xl leading-relaxed">
-            We build AI agents and workflow automation for healthcare companies.
-            Prior auth, clinical documentation, patient communication, and
-            billing. Engineers who understand regulated environments.
+            Dedicated engineers and QA testers who embed in your team and ship.
+            Web infrastructure, product and mobile apps, AI automation, EHR
+            integration, and device-to-software communication. HIPAA-aware from
+            day one.
           </p>
           <div className="mt-8">
             <Button href="/contact/" size="lg">

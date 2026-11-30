@@ -11,23 +11,25 @@ import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
-  title: "AI Automation for Logistics and Supply Chain",
+  title: "Engineering Teams for Logistics and Supply Chain Companies",
   description:
-    "We build AI agents and workflow automation for logistics companies: route optimization, demand forecasting, carrier communication, and shipment tracking. Engineers who know supply chain.",
+    "Dedicated engineers and QA testers for logistics and supply chain companies. TMS and WMS integration, mobile apps, AI automation, and IoT device communication. Ship features faster.",
   keywords: [
-    "ai automation for logistics",
-    "ai agents for logistics",
-    "logistics workflow automation",
-    "supply chain ai",
-    "warehouse automation ai",
-    "route optimization ai",
+    "engineering teams for logistics companies",
+    "logistics software development companies",
+    "dedicated engineers logistics",
+    "supply chain software development company",
+    "logistics software development services",
+    "ai in logistics",
+    "warehouse management software development",
+    "fleet management software development",
   ],
   openGraph: {
     ...ogDefaults("/industries/logistics/"),
-    images: [ogImageUrl("AI Automation for Logistics")],
-    title: "AI Automation for Logistics and Supply Chain",
+    images: [ogImageUrl("Engineering Teams for Logistics Companies")],
+    title: "Engineering Teams for Logistics and Supply Chain Companies",
     description:
-      "AI agents and workflow automation for logistics and supply chain: route optimization, demand forecasting, carrier communication, and shipment tracking.",
+      "Dedicated engineers and QA testers for logistics companies. TMS, WMS, mobile apps, AI automation, and IoT device integration. Engineers who know supply chain.",
   },
   alternates: { canonical: "https://wfnext.com/industries/logistics/" },
 };
@@ -71,10 +73,13 @@ const howWeWork = [
 ];
 
 const engineerTypes = [
-  "Python and data engineers for forecasting and optimization pipelines",
-  "Backend engineers with TMS and WMS integration experience",
-  "AI and ML engineers for route optimization and demand prediction",
-  "Full-stack engineers for visibility dashboards and operator tooling",
+  "Web and infrastructure engineers for cloud-hosted logistics platforms",
+  "Full-stack product engineers for operator dashboards and customer-facing apps",
+  "Mobile engineers (React Native, Flutter) for driver and warehouse apps",
+  "AI and ML engineers for route optimization, demand forecasting, and anomaly detection",
+  "Backend engineers with TMS, WMS, and ERP integration experience",
+  "IoT and device engineers for hardware-to-software communication and telemetry pipelines",
+  "QA engineers experienced with high-availability logistics systems",
 ];
 
 const faqItems: FAQ[] = [
@@ -155,13 +160,13 @@ export default function LogisticsPage() {
             LOGISTICS AND SUPPLY CHAIN
           </Badge>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-dark-900 dark:text-dark-50 leading-tight">
-            Move Faster. Miss Less.
+            Engineering Teams for Logistics and Supply Chain Companies
           </h1>
           <p className="mt-4 text-lg text-dark-700 dark:text-dark-200 max-w-2xl leading-relaxed">
-            We build AI agents and workflow automation for logistics and supply
-            chain companies. Route optimization, demand forecasting, carrier
-            communication, and shipment tracking. Engineers who understand the
-            operational edge, not just the API.
+            Dedicated engineers and QA testers who embed in your team and ship.
+            Web infrastructure, operator and mobile apps, AI automation, TMS and
+            WMS integration, and IoT device communication. Engineers who
+            understand the operational edge, not just the API.
           </p>
           <div className="mt-8">
             <Button href="/contact/" size="lg">
