@@ -258,6 +258,38 @@ export const jobOpenings: JobOpening[] = [
     maxSalary: 300000,
   },
   {
+    slug: "senior-mern-stack-developer-logistics-noida",
+    title: "Senior MERN Stack Developer (Logistics Domain)",
+    department: "Engineering",
+    location: "Sector 153, Noida",
+    type: "Full-time (Work from Office)",
+    experience: "6+ years",
+    summary:
+      "Build and own full-stack features for logistics and supply chain clients on a MERN stack. You bring deep React, Node.js, and MongoDB experience plus real exposure to logistics operations: TMS, WMS, dispatch workflows, or supply chain platforms.",
+    responsibilities: [
+      "Own full-stack features across React frontends, Node.js APIs, and MongoDB databases for logistics clients",
+      "Integrate with TMS, WMS, ERP, and third-party carrier APIs",
+      "Design and implement real-time tracking, dispatch, and route management workflows",
+      "Lead technical scoping for new logistics features and review code from junior engineers",
+      "Work directly with US-based logistics clients on scope, sprint planning, and delivery",
+    ],
+    requirements: [
+      "6+ years of professional experience in full-stack development with React, Node.js, and MongoDB",
+      "Hands-on knowledge of the logistics industry: TMS, WMS, dispatch, fleet management, or supply chain operations",
+      "Strong TypeScript skills and comfort with REST and GraphQL APIs",
+      "Experience with real-time systems (WebSockets, event-driven architectures)",
+      "Comfortable working from our Sector 153, Noida office full-time",
+      "Good written and verbal English for direct client communication",
+    ],
+    niceToHave: [
+      "Experience with React Native or Flutter for driver/warehouse mobile apps",
+      "Exposure to route optimization or demand forecasting systems",
+      "AWS, GCP, or Azure deployment experience",
+    ],
+    minSalary: 1500000,
+    maxSalary: 3000000,
+  },
+  {
     slug: "social-media-content-creator",
     title: "Social Media Content Creator",
     department: "Growth",
