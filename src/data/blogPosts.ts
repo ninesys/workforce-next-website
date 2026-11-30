@@ -75,6 +75,10 @@ import howToFindHealthcareSoftwareDevelopmentCompany from "./blog/how-to-find-he
 import ehrSoftwareDevelopmentBuildVsBuyVsTeam from "./blog/ehr-software-development-build-vs-buy-vs-team";
 import hipaaCompliantAppDevelopmentRequirements from "./blog/hipaa-compliant-app-development-requirements";
 import healthcareMobileAppDevelopmentCliniciansPatients from "./blog/healthcare-mobile-app-development-clinicians-patients";
+import whatToLookForLogisticsSoftwareDevelopmentCompany from "./blog/what-to-look-for-logistics-software-development-company";
+import aiInLogisticsWhereItEarnsItsKeep from "./blog/ai-in-logistics-where-it-earns-its-keep";
+import fleetManagementSoftwareDevelopmentDedicatedTeamVsVendor from "./blog/fleet-management-software-development-dedicated-team-vs-vendor";
+import supplyChainSoftwareDevelopmentScopeTeamLogisticsPlatform from "./blog/supply-chain-software-development-scope-team-logistics-platform";
 
 export type { BlogPost, BlogFAQ };
 
@@ -165,4 +169,8 @@ export const blogPosts: BlogPost[] = [
   ehrSoftwareDevelopmentBuildVsBuyVsTeam,
   hipaaCompliantAppDevelopmentRequirements,
   healthcareMobileAppDevelopmentCliniciansPatients,
+  whatToLookForLogisticsSoftwareDevelopmentCompany,
+  aiInLogisticsWhereItEarnsItsKeep,
+  fleetManagementSoftwareDevelopmentDedicatedTeamVsVendor,
+  supplyChainSoftwareDevelopmentScopeTeamLogisticsPlatform,
 ];
