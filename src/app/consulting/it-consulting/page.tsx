@@ -1,6 +1,4 @@
 import { Metadata } from "next";
-import Button from "@/components/ui/Button";
-import Badge from "@/components/ui/Badge";
 import {
   generateServiceSchema,
   generateBreadcrumbSchema,
@@ -8,6 +6,14 @@ import {
 } from "@/lib/jsonLd";
 import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
+import ConsultingPageTemplate, {
+  type WhyPoint,
+  type UseCase,
+  type WhenToHireItem,
+  type ScreeningSignal,
+  type EngagementModel,
+  type Step,
+} from "@/components/consulting/ConsultingPageTemplate";
 
 export const metadata: Metadata = {
   title: "IT Consulting for Startups and Enterprises",
@@ -51,7 +57,7 @@ const skills = [
   "Platform Engineering",
 ];
 
-const whyPoints = [
+const whyPoints: WhyPoint[] = [
   {
     title: "Hands-on consultants who have built and run real systems",
     description:
@@ -87,7 +93,7 @@ const responsibilities = [
   "Advising on AI adoption: where AI earns its keep in your business, where it's overkill, build-vs-buy on AI tooling, hire vs train",
 ];
 
-const useCases = [
+const useCases: UseCase[] = [
   {
     scenario: "Fractional CTO for a Series A startup",
     examples: "Founder is technical but stretched. We embed 15 hours/week to own architecture decisions, hiring, security posture, and vendor selection. Bridges the gap until a full-time CTO is hired.",
@@ -114,7 +120,7 @@ const useCases = [
   },
 ];
 
-const whenToHire = [
+const whenToHire: WhenToHireItem[] = [
   {
     scenario: "You need a strategic IT advisor but cannot justify a full-time CTO yet",
     recommendation: "Hire a fractional CTO (10 to 20 hours/week)",
@@ -141,7 +147,7 @@ const whenToHire = [
   },
 ];
 
-const screeningSignals = [
+const screeningSignals: ScreeningSignal[] = [
   {
     signal: "Code-credible operator",
     detail:
@@ -174,7 +180,7 @@ const screeningSignals = [
   },
 ];
 
-const engagementModels = [
+const engagementModels: EngagementModel[] = [
   {
     name: "Fractional CTO",
     hours: "10 to 20 hours per week",
@@ -198,7 +204,7 @@ const engagementModels = [
   },
 ];
 
-const steps = [
+const steps: Step[] = [
   { step: "01", title: "Share your context", description: "Tell us your stage, team size, the decisions on your plate, and what you need help with." },
   { step: "02", title: "SethAI matches consultants", description: "SethAI screens for relevant industry, stack, and engagement-model fit. Shortlist in 48 hours." },
   { step: "03", title: "You interview your picks", description: "Talk to consultants directly. Test reasoning, communication, and working style." },
@@ -271,201 +277,70 @@ export default function ITConsultingPage() {
     `${siteMetadata.url}/consulting/it-consulting/`,
     "Consulting"
   );
-
   const breadcrumbSchema = generateBreadcrumbSchema([
     { name: "Home", url: siteMetadata.url },
     { name: "Consulting", url: `${siteMetadata.url}/consulting/` },
     { name: "IT Consulting", url: `${siteMetadata.url}/consulting/it-consulting/` },
   ]);
-
   const faqSchema = generateFAQPageSchema(faqItems);
 
   return (
-    <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-
-      <section className="bg-gradient-to-br from-primary-50 via-white to-primary-50/50 dark:from-dark-900 dark:via-dark-900 dark:to-dark-800 pt-32 pb-16 md:pt-40 md:pb-20">
-        <div className="container-custom max-w-4xl">
-          <Badge variant="primary" className="mb-4">IT CONSULTING</Badge>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-dark-900 dark:text-dark-50 leading-tight">IT Consulting Services for Startups to Enterprises</h1>
-          <p className="mt-4 text-lg text-dark-600 dark:text-dark-200 max-w-2xl">
-            Hands-on, code-credible IT consultants who have built and run the
-            systems they advise on. Fractional CTO, project engagements, or
-            strategic retainer. Vendor-agnostic recommendations, written
-            deliverables.
+    <ConsultingPageTemplate
+      badge="IT CONSULTING"
+      h1="IT Consulting Services for Startups to Enterprises"
+      heroDescription="Hands-on, code-credible IT consultants who have built and run the systems they advise on. Fractional CTO, project engagements, or strategic retainer. Vendor-agnostic recommendations, written deliverables."
+      heroPrimaryCta="Start a project"
+      introHeading="What real IT consulting looks like in 2026"
+      introBody={
+        <>
+          <p>
+            IT consulting got a bad name from the era of partners who flew in,
+            ran a 6-month engagement, produced a deck, and left the team to
+            figure out implementation. That model is dead. What works in 2026
+            is hands-on consultants who write code, draw real systems, defend
+            ADRs with explicit tradeoffs, and stay through implementation so
+            the advice adapts to reality.
           </p>
-          <div className="mt-8 flex flex-wrap gap-4">
-            <Button href="/contact/" size="lg">Start a project</Button>
-            <Button href="#engagement" variant="outline" size="lg">See engagement options</Button>
-          </div>
-        </div>
-      </section>
-
-      <section className="section-padding bg-white dark:bg-dark-900">
-        <div className="container-custom max-w-4xl">
-          <h2 className="text-2xl md:text-3xl font-extrabold text-dark-900 dark:text-dark-50 mb-6">What real IT consulting looks like in 2026</h2>
-          <div className="space-y-4 text-dark-600 dark:text-dark-200 leading-relaxed">
-            <p>
-              IT consulting got a bad name from the era of partners who flew in,
-              ran a 6-month engagement, produced a deck, and left the team to
-              figure out implementation. That model is dead. What works in 2026
-              is hands-on consultants who write code, draw real systems, defend
-              ADRs with explicit tradeoffs, and stay through implementation so
-              the advice adapts to reality.
-            </p>
-            <p>
-              An IT consultant worth hiring picks vendors pragmatically (not
-              based on partnerships or referral fees), thinks about cost as a
-              first-class constraint, and produces written deliverables you can
-              actually act on. They have built the systems they advise on and
-              been on-call for the incidents.
-            </p>
-            <p>
-              Every consultant we place is screened for this. For execution
-              capacity instead of advisory, see our{" "}
-              <a href="/hire/software-engineers/" className="text-primary-600 hover:underline">software engineers</a> or{" "}
-              <a href="/hire/software-architects/" className="text-primary-600 hover:underline">software architects</a> pages.
-              For automation-specific advisory, see{" "}
-              <a href="/hire/automation-consultants/" className="text-primary-600 hover:underline">automation consultants</a>.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="section-padding bg-primary-50 dark:bg-dark-800">
-        <div className="container-custom">
-          <h2 className="text-2xl md:text-3xl font-extrabold text-dark-900 dark:text-dark-50 text-center mb-12">Why hire IT consultants from Workforce Next</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {whyPoints.map((point) => (
-              <div key={point.title} className="p-6 rounded-xl bg-white dark:bg-dark-900 border border-dark-50 dark:border-dark-700 hover:shadow-card transition-all">
-                <h3 className="font-bold text-dark-900 dark:text-dark-50">{point.title}</h3>
-                <p className="mt-2 text-sm text-dark-600 dark:text-dark-200 leading-relaxed">{point.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-padding bg-white dark:bg-dark-900">
-        <div className="container-custom max-w-4xl">
-          <h2 className="text-2xl md:text-3xl font-extrabold text-dark-900 dark:text-dark-50 mb-6">What an IT consultant actually does</h2>
-          <p className="text-dark-600 dark:text-dark-200 leading-relaxed mb-8">When you hire an IT consultant through Workforce Next, here is the work they take ownership of:</p>
-          <ul className="space-y-3">
-            {responsibilities.map((item) => (
-              <li key={item} className="flex gap-3 text-dark-600 dark:text-dark-200 leading-relaxed">
-                <span aria-hidden className="mt-2 h-1.5 w-1.5 rounded-full bg-primary-500 flex-shrink-0" />
-                <span>{item}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="section-padding bg-primary-50 dark:bg-dark-800">
-        <div className="container-custom max-w-5xl">
-          <h2 className="text-2xl md:text-3xl font-extrabold text-dark-900 dark:text-dark-50 mb-6">Common IT consulting engagements</h2>
-          <p className="text-dark-600 dark:text-dark-200 leading-relaxed mb-8 max-w-3xl">A snapshot of the kinds of work IT consultants take on for our customers.</p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            {useCases.map((u) => (
-              <div key={u.scenario} className="p-6 rounded-xl bg-white dark:bg-dark-900 border border-dark-50 dark:border-dark-700">
-                <h3 className="font-bold text-dark-900 dark:text-dark-50 mb-2">{u.scenario}</h3>
-                <p className="text-sm text-dark-600 dark:text-dark-200 leading-relaxed">{u.examples}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-padding bg-white dark:bg-dark-900">
-        <div className="container-custom max-w-5xl">
-          <h2 className="text-2xl md:text-3xl font-extrabold text-dark-900 dark:text-dark-50 mb-6">Fractional CTO, project, or retainer: which engagement?</h2>
-          <p className="text-dark-600 dark:text-dark-200 leading-relaxed mb-8 max-w-3xl">Different problems need different engagement shapes. Here is how we help customers decide.</p>
-          <div className="space-y-4">
-            {whenToHire.map((item) => (
-              <div key={item.scenario} className="p-6 rounded-xl bg-white dark:bg-dark-900 border border-dark-50 dark:border-dark-700">
-                <h3 className="font-bold text-dark-900 dark:text-dark-50 mb-1">{item.scenario}</h3>
-                <p className="text-sm font-bold text-primary-500 mb-3">{item.recommendation}</p>
-                <p className="text-sm text-dark-600 dark:text-dark-200 leading-relaxed">{item.reason}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-padding bg-primary-50 dark:bg-dark-800">
-        <div className="container-custom">
-          <h2 className="text-2xl md:text-3xl font-extrabold text-dark-900 dark:text-dark-50 text-center mb-8">Skills we screen for</h2>
-          <div className="flex flex-wrap justify-center gap-3 mb-12">
-            {skills.map((skill) => (
-              <span key={skill} className="px-4 py-2 bg-white dark:bg-dark-900 text-dark-700 dark:text-dark-200 rounded-lg text-sm font-medium border border-dark-100 dark:border-dark-700">{skill}</span>
-            ))}
-          </div>
-          <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-5">
-            {screeningSignals.map((item) => (
-              <div key={item.signal} className="p-6 rounded-xl bg-white dark:bg-dark-900 border border-dark-50 dark:border-dark-700">
-                <h3 className="font-bold text-dark-900 dark:text-dark-50 mb-2">{item.signal}</h3>
-                <p className="text-sm text-dark-600 dark:text-dark-200 leading-relaxed">{item.detail}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="engagement" className="section-padding bg-white dark:bg-dark-900">
-        <div className="container-custom max-w-5xl">
-          <h2 className="text-2xl md:text-3xl font-extrabold text-dark-900 dark:text-dark-50 mb-6">Engagement models</h2>
-          <p className="text-dark-600 dark:text-dark-200 leading-relaxed mb-8 max-w-3xl">Three ways to work with our IT consultants. Match the shape to your problem.</p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {engagementModels.map((model) => (
-              <div key={model.name} className="p-6 rounded-xl bg-white dark:bg-dark-900 border border-dark-50 dark:border-dark-700 flex flex-col">
-                <h3 className="text-lg font-extrabold text-dark-900 dark:text-dark-50">{model.name}</h3>
-                <p className="mt-1 text-sm font-bold text-primary-500">{model.hours}</p>
-                <p className="mt-4 text-sm text-dark-600 dark:text-dark-200 leading-relaxed">{model.best}</p>
-                <p className="mt-4 text-sm text-dark-600 dark:text-dark-200 leading-relaxed border-t border-dark-50 dark:border-dark-700 pt-4">{model.includes}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-padding bg-primary-50 dark:bg-dark-800">
-        <div className="container-custom">
-          <h2 className="text-2xl md:text-3xl font-extrabold text-dark-900 dark:text-dark-50 text-center mb-12">How it works</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {steps.map((s) => (
-              <div key={s.step} className="text-center">
-                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary-100 text-primary-700 font-bold text-lg mb-4">{s.step}</div>
-                <h3 className="font-bold text-dark-900 dark:text-dark-50">{s.title}</h3>
-                <p className="mt-2 text-sm text-dark-600 dark:text-dark-200 leading-relaxed">{s.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-padding bg-white dark:bg-dark-900">
-        <div className="container-custom max-w-4xl">
-          <h2 className="text-2xl md:text-3xl font-extrabold text-dark-900 dark:text-dark-50 mb-8">Common questions about IT consulting</h2>
-          <div className="space-y-4">
-            {faqItems.map((faq) => (
-              <div key={faq.question} className="p-6 rounded-xl bg-white dark:bg-dark-900 border border-dark-50 dark:border-dark-700">
-                <h3 className="font-bold text-dark-900 dark:text-dark-50">{faq.question}</h3>
-                <p className="mt-3 text-dark-600 dark:text-dark-200 leading-relaxed">{faq.answer}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-padding bg-gradient-to-r from-primary-500 to-primary-600">
-        <div className="container-custom text-center">
-          <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-4">Ready to talk IT strategy?</h2>
-          <p className="text-primary-100 max-w-xl mx-auto mb-8">Tell us what decision you&apos;re trying to make and we will scope an engagement within 48 hours.</p>
-          <Button href="/contact/" variant="white" size="lg">Start a conversation</Button>
-        </div>
-      </section>
-    </>
+          <p>
+            An IT consultant worth hiring picks vendors pragmatically (not
+            based on partnerships or referral fees), thinks about cost as a
+            first-class constraint, and produces written deliverables you can
+            actually act on. They have built the systems they advise on and
+            been on-call for the incidents.
+          </p>
+          <p>
+            Every consultant we place is screened for this. For execution
+            capacity instead of advisory, see our{" "}
+            <a href="/hire/developers/" className="text-primary-600 hover:underline">software engineers</a> or{" "}
+            <a href="/hire/developers/" className="text-primary-600 hover:underline">software architects</a>.
+            For automation-specific advisory, see{" "}
+            <a href="/ai-automation-agency/" className="text-primary-600 hover:underline">AI automation</a>.
+          </p>
+        </>
+      }
+      whyHeading="Why hire IT consultants from Workforce Next"
+      whyPoints={whyPoints}
+      responsibilitiesHeading="What an IT consultant actually does"
+      responsibilitiesIntro="When you hire an IT consultant through Workforce Next, here is the work they take ownership of:"
+      responsibilities={responsibilities}
+      useCasesHeading="Common IT consulting engagements"
+      useCasesIntro="A snapshot of the kinds of work IT consultants take on for our customers."
+      useCases={useCases}
+      whenToHireHeading="Fractional CTO, project, or retainer: which engagement?"
+      whenToHireIntro="Different problems need different engagement shapes. Here is how we help customers decide."
+      whenToHire={whenToHire}
+      skills={skills}
+      screeningSignals={screeningSignals}
+      engagementModelsIntro="Three ways to work with our IT consultants. Match the shape to your problem."
+      engagementModels={engagementModels}
+      steps={steps}
+      faqHeading="Common questions about IT consulting"
+      faqItems={faqItems}
+      ctaHeading="Ready to talk IT strategy?"
+      ctaDescription="Tell us what decision you're trying to make and we will scope an engagement within 48 hours."
+      serviceSchema={serviceSchema}
+      breadcrumbSchema={breadcrumbSchema}
+      faqSchema={faqSchema}
+    />
   );
 }
