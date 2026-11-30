@@ -67,6 +67,10 @@ import andelaVsTuringComparison2026 from "./blog/andela-vs-turing-comparison-202
 import clearEngineeringBacklogWithoutSlowingCoreTeam from "./blog/clear-engineering-backlog-without-slowing-core-team";
 import lowRiskWayToTrialADedicatedDeveloper from "./blog/low-risk-way-to-trial-a-dedicated-developer";
 import dedicatedDeveloperReplacementAndExitTerms from "./blog/dedicated-developer-replacement-and-exit-terms";
+import onePartnerEveryStackWhyHorizontalCoverageBeatsMultipleVendors from "./blog/one-partner-every-stack-why-horizontal-coverage-beats-multiple-vendors";
+import whenGeneralistRemoteEngineerBeatsSpecialist from "./blog/when-generalist-remote-engineer-beats-specialist";
+import whoMaintainsYourSoftwareAfterAgencyLeaves from "./blog/who-maintains-your-software-after-agency-leaves";
+import legacyCodeRemoteEngineerTakeover from "./blog/legacy-code-remote-engineer-takeover";
 
 export type { BlogPost, BlogFAQ };
 
@@ -149,4 +153,8 @@ export const blogPosts: BlogPost[] = [
   whatAddingRemoteEngineerLooksLikeFirstTwoWeeks,
   augmentingVsReplacingDedicatedRemoteDeveloper,
   first30DaysWithNewDedicatedEngineer,
+  onePartnerEveryStackWhyHorizontalCoverageBeatsMultipleVendors,
+  whenGeneralistRemoteEngineerBeatsSpecialist,
+  whoMaintainsYourSoftwareAfterAgencyLeaves,
+  legacyCodeRemoteEngineerTakeover,
 ];
