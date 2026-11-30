@@ -32,14 +32,6 @@ export const mainNavItems: NavItem[] = [
         ],
       },
       {
-        title: "4. Industries",
-        description: "AI automation built for how your industry actually works.",
-        items: [
-          { label: "Healthcare AI", href: "/industries/healthcare" },
-          { label: "Logistics & Supply Chain AI", href: "/industries/logistics" },
-        ],
-      },
-      {
         title: "By company stage",
         description: "Tailored offers by funding stage and team size.",
         items: [
@@ -59,6 +51,14 @@ export const mainNavItems: NavItem[] = [
           { label: "For Dubai & UAE", href: "/for/dubai" },
         ],
       },
+    ],
+  },
+  {
+    label: "Industries",
+    href: "/industries",
+    children: [
+      { label: "Healthcare", href: "/industries/healthcare" },
+      { label: "Logistics & Supply Chain", href: "/industries/logistics" },
     ],
   },
   { label: "How We Work", href: "/how-we-work" },

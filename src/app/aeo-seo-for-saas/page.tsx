@@ -12,7 +12,7 @@ import { FAQ } from "@/types";
 export const metadata: Metadata = {
   title: "AI Visibility for SaaS: AEO and GEO Sprint",
   description:
-    "GenZ doesn't search anymore. They ask ChatGPT, Perplexity, Gemini. We control what AI tells them about your SaaS, so AI sends them straight to your product.",
+    "Your buyers stopped Googling. They ask ChatGPT, Perplexity, Gemini. We control what AI tells them about your SaaS, so AI sends them straight to your product.",
   keywords: [
     "AEO for SaaS",
     "SEO for SaaS startups",
@@ -27,10 +27,10 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/aeo-seo-for-saas/"),
-    images: [ogImageUrl("GenZ Asks AI, Not Google. Make AI Recommend Your SaaS.")],
-    title: "GenZ Asks AI, Not Google. Make AI Recommend Your SaaS.",
+    images: [ogImageUrl("Your Buyers Ask AI, Not Google. Make AI Recommend Your SaaS.")],
+    title: "Your Buyers Ask AI, Not Google. Make AI Recommend Your SaaS.",
     description:
-      "GenZ asks AI. We control what AI tells them about your SaaS, so AI sends them straight to your product.",
+      "Your buyers ask AI. We control what AI tells them about your SaaS, so AI sends them straight to your product.",
   },
   alternates: {
     canonical: `${siteMetadata.url}/aeo-seo-for-saas/`,
@@ -43,6 +43,8 @@ const engines = [
   { name: "Gemini", glyph: "G" },
   { name: "Claude", glyph: "C" },
   { name: "AI Overviews", glyph: "AI" },
+  { name: "Copilot", glyph: "Co" },
+  { name: "Grok", glyph: "Gr" },
   { name: "You.com", glyph: "Y" },
 ];
 
@@ -189,14 +191,14 @@ export default function AeoSeoForSaasPage() {
             AEO · SEO · GEO FOR SAAS
           </Badge>
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-[1.05] tracking-tight">
-            GenZ doesn&apos;t Google.
+            Your buyers stopped Googling.
             <br />
             <span className="bg-gradient-to-r from-primary-300 via-primary-400 to-primary-200 bg-clip-text text-transparent">
               They ask AI.
             </span>
           </h1>
           <p className="mt-8 text-lg md:text-2xl text-primary-100/90 max-w-2xl mx-auto leading-relaxed">
-            We make AI recommend <span className="text-white font-bold">your SaaS</span> and send buyers straight to your product.
+            We make AI recommend <span className="text-white font-bold">your SaaS</span> across every engine that matters.
           </p>
 
           {/* Engine chips */}
