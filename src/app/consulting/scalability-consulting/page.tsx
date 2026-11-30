@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/consulting/scalability-consulting/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Scalability Consulting for SaaS Startups")],
     title: "Scalability Consulting for SaaS Startups",
     description:
       "Performance audits, database scaling, microservices migration, cloud cost optimization. For growing companies hitting scale walls.",

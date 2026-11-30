@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/data-engineers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire Data Engineers from India")],
     title: "Hire Data Engineers from India",
     description:
       "Pre-vetted data engineers skilled in dbt, Airflow, Spark, Snowflake, and modern data lakehouses. SethAI-screened.",

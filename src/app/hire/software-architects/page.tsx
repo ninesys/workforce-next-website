@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/software-architects/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire Software Architects from India")],
     title: "Hire Software Architects from India",
     description:
       "Pre-vetted software architects for system design, scaling, and modernization. Fractional or full-time. SethAI-screened.",

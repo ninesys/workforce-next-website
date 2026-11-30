@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/fullstack-developers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire Full Stack Developers from India")],
     title: "Hire Full Stack Developers from India",
     description:
       "Pre-vetted full stack engineers skilled in Node.js, Python, React, and AWS. SethAI-screened for skills and longevity.",

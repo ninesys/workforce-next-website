@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ogDefaults } from "@/data/siteMetadata";
+import { ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import Button from "@/components/ui/Button";
 import Badge from "@/components/ui/Badge";
 import { generateServiceSchema, generateBreadcrumbSchema, generateFAQPageSchema } from "@/lib/jsonLd";
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/product-engineers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire Product Engineers from India")],
     title: "Hire Product Engineers from India",
     description:
       "Engineers matched by industry context, not just tech stack. Fintech, logistics, healthtech, SaaS and more.",

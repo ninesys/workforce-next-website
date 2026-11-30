@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ogDefaults } from "@/data/siteMetadata";
+import { ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import Button from "@/components/ui/Button";
 import Badge from "@/components/ui/Badge";
 import {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/india-handled/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("India Handled | What's Covered Under Managed Staff Augmentation")],
     title: "India Handled | What's Covered Under Managed Staff Augmentation",
     description:
       "PF, gratuity, GST, FEMA, equipment, and IP, all under one invoice. The operating model behind managed staff augmentation from India.",

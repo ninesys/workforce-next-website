@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/ios-developers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire iOS Application Developers from India")],
     title: "Hire iOS Application Developers from India",
     description:
       "Pre-vetted iOS engineers across Swift, SwiftUI, UIKit, and App Store delivery. SethAI-screened for technical depth and longevity.",

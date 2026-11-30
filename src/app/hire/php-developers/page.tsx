@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/php-developers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire PHP Developers from India")],
     title: "Hire PHP Developers from India",
     description:
       "Pre-vetted PHP engineers for Laravel, Symfony, WordPress, Magento, and modernization. SethAI-screened.",

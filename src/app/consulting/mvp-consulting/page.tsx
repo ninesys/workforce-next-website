@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/consulting/mvp-consulting/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("MVP Consulting for Founders")],
     title: "MVP Consulting for Founders",
     description:
       "Scope advisory, tech stack selection, build vs no-code, founding team shape, prelaunch validation. For pre-seed and seed founders.",

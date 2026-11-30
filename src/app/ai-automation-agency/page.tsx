@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ogDefaults, siteMetadata } from "@/data/siteMetadata";
+import { ogDefaults, siteMetadata, ogImageUrl } from "@/data/siteMetadata";
 import Button from "@/components/ui/Button";
 import Badge from "@/components/ui/Badge";
 import {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/ai-automation-agency/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("AI Automation Agency for Technical Founders")],
     title: "AI Automation Agency for Technical Founders",
     description:
       "Workforce Next is an AI automation agency built for technical founders. AI agents, workflow automation, vibe-code hardening, and dedicated engineers.",

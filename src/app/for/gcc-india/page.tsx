@@ -8,7 +8,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/for/gcc-india/"),
-    images: ["/images/pages/gcc-india-hero.webp"],
+    images: [ogImageUrl("India GCC: Build-Operate-Transfer Setup")],
     title: "India GCC: Build-Operate-Transfer Setup",
     description:
       "Build and operate your Global Capability Center in India, then transfer full ownership to you on your timeline.",

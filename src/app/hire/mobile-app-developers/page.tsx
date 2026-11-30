@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/mobile-app-developers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Mobile App Development Company India | Workforce Next")],
     title: "Mobile App Development Company India | Workforce Next",
     description:
       "React Native, Flutter, iOS, and Android engineers from India. Dedicated pods, SethAI-screened, daily timezone overlap.",

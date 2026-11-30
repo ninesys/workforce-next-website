@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ogDefaults } from "@/data/siteMetadata";
+import { ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import Button from "@/components/ui/Button";
 import Badge from "@/components/ui/Badge";
 import { generateBreadcrumbSchema, generateFAQPageSchema } from "@/lib/jsonLd";
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/why-teams-stay/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Why Developers Stay | Offshore Developer Retention")],
     title: "Why Developers Stay | Offshore Developer Retention",
     description:
       "Industry average engagement: 4 to 6 months. Ours: 18+ months. The structure behind the difference.",

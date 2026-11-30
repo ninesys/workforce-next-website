@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/wordpress-developers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire WordPress Developers from India")],
     title: "Hire WordPress Developers from India",
     description:
       "Pre-vetted WordPress engineers for custom themes, plugins, WooCommerce, headless WP, and performance work. SethAI-screened.",

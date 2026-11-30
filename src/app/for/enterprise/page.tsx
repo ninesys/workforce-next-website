@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ogDefaults } from "@/data/siteMetadata";
+import { ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import Button from "@/components/ui/Button";
 import Badge from "@/components/ui/Badge";
 import {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/for/enterprise/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Enterprise Engineering Services")],
     title: "Enterprise Engineering Services",
     description:
       "Expert on-demand, staff augmentation, and fixed-scope consulting for enterprise teams.",

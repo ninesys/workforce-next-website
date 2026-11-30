@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ogDefaults } from "@/data/siteMetadata";
+import { ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import Button from "@/components/ui/Button";
 import Badge from "@/components/ui/Badge";
 import { generateServiceSchema, generateBreadcrumbSchema, generateFAQPageSchema } from "@/lib/jsonLd";
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/qa-testers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire QA Engineers & Testers from India")],
     title: "Hire QA Engineers & Testers from India",
     description:
       "QA engineers who care about quality, not just test cases. Manual, automation, performance, and security testing.",

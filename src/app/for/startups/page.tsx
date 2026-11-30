@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ogDefaults } from "@/data/siteMetadata";
+import { ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import Button from "@/components/ui/Button";
 import Badge from "@/components/ui/Badge";
 import {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/for/startups/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire Dedicated Developers: Engineering Pods for Startups")],
     title: "Hire Dedicated Developers: Engineering Pods for Startups",
     description:
       "Hire dedicated developers who take ownership of your product. Build a 3 to 8 person engineering pod, screened by SethAI, in 30 days.",

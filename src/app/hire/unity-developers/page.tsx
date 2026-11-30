@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/unity-developers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire Unity Developers from India")],
     title: "Hire Unity Developers from India",
     description:
       "Pre-vetted Unity engineers across mobile, AR/VR, PC, and WebGL. Asset Store, Steam, App Store delivery experience. SethAI-screened.",

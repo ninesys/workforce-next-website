@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/consulting/it-consulting/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("IT Consulting for Startups and Enterprises")],
     title: "IT Consulting for Startups and Enterprises",
     description:
       "Strategic IT consulting. Tech roadmaps, vendor selection, modernization, IT spend, security posture. Fractional CTO or project-based.",

@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ogDefaults, siteMetadata } from "@/data/siteMetadata";
+import { ogDefaults, siteMetadata, ogImageUrl } from "@/data/siteMetadata";
 import Button from "@/components/ui/Button";
 import Badge from "@/components/ui/Badge";
 import {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/nearshore-software-development/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Nearshore Software Development Company, India")],
     title: "Nearshore Software Development Company, India",
     description:
       "India-based nearshore software development. Dedicated engineering teams with daily timezone overlap for US, UK, and EU clients. SethAI-matched engineers.",

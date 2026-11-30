@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/rag-developers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire RAG Pipeline Developers from India")],
     title: "Hire RAG Pipeline Developers from India",
     description:
       "Hire pre-vetted RAG pipeline developers from India. SethAI-screened for skills and longevity.",

@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/software-engineers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire Software Engineers from India")],
     title: "Hire Software Engineers from India",
     description:
       "Pre-vetted software engineers across the stack. Matched by context, screened for longevity. SethAI-powered.",

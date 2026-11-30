@@ -5,7 +5,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/fractional-project-manager/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire Fractional Project Managers from India")],
     title: "Hire Fractional Project Managers from India",
     description:
       "Senior-level roadmap, sprint, and stakeholder coordination at part-time cost. Pre-vetted by SethAI for ownership and communication.",

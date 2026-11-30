@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/cloud-cost-engineer/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire Cloud Cost Engineers from India")],
     title: "Hire Cloud Cost Engineers from India",
     description:
       "Cloud cost engineers who pay for themselves in measurable monthly savings. AWS, Azure, GCP FinOps specialists. SethAI-screened.",

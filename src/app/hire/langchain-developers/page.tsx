@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/langchain-developers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire LangChain Developers from India")],
     title: "Hire LangChain Developers from India",
     description:
       "Hire pre-vetted LangChain developers from India. SethAI-screened for skills and longevity.",

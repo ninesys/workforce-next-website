@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/aeo-seo-for-saas/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("GenZ Asks AI, Not Google. Make AI Recommend Your SaaS.")],
     title: "GenZ Asks AI, Not Google. Make AI Recommend Your SaaS.",
     description:
       "GenZ asks AI. We control what AI tells them about your SaaS, so AI sends them straight to your product.",

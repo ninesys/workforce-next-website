@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/vibe-code-engineer/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire Vibe-Code Engineers from India")],
     title: "Hire Vibe-Code Engineers from India",
     description:
       "Engineers who turn AI-generated drafts into production-ready code. Cursor, Copilot, v0 audit specialists.",

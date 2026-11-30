@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ogDefaults } from "@/data/siteMetadata";
+import { ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import Button from "@/components/ui/Button";
 import Badge from "@/components/ui/Badge";
 import {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/how-we-work/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("How We Work | AI Automation Agency for Founders")],
     title: "How We Work | AI Automation Agency for Founders",
     description:
       "How we deliver our four services. One partner across the whole arc.",

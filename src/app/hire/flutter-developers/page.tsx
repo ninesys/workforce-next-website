@@ -6,7 +6,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
 } from "@/lib/jsonLd";
-import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
+import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/hire/flutter-developers/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("Hire Flutter Developers from India")],
     title: "Hire Flutter Developers from India",
     description:
       "Pre-vetted Flutter engineers for iOS, Android, and web from one codebase. SethAI-screened.",

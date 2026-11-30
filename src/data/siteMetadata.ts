@@ -28,3 +28,9 @@ export function ogDefaults(path: string) {
     locale: "en_US",
   };
 }
+
+export function ogImageUrl(title: string, sub?: string): string {
+  const params = new URLSearchParams({ title });
+  if (sub) params.set("sub", sub);
+  return `${siteMetadata.url}/api/og?${params.toString()}`;
+}

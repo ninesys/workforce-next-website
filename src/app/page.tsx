@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ogDefaults } from "@/data/siteMetadata";
+import { ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import Hero from "@/components/home/Hero";
 import EntityDefinition from "@/components/home/EntityDefinition";
 import ProofPoints from "@/components/home/ProofPoints";
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     ...ogDefaults("/"),
-    images: ["/images/og-default.png"],
+    images: [ogImageUrl("AI Automation Agency for Founders")],
     title: "AI Automation Agency for Founders",
     description:
       "AI automation agency for founders and startups. AI agents, workflow automation, and offshore dedicated developers, from one partner.",
