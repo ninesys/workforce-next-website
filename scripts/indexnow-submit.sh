@@ -150,6 +150,29 @@ URLS=(
   "https://${HOST}/hire/mobile-app-developers/"
   "https://${HOST}/blog/time-and-materials-vs-fixed-price-vs-dedicated-team/"
   "https://${HOST}/for/gcc-india/"
+  # Hire consolidated
+  "https://${HOST}/hire/developers/"
+  # Industries
+  "https://${HOST}/industries/healthcare/"
+  "https://${HOST}/industries/logistics/"
+  # Careers - new
+  "https://${HOST}/careers/full-stack-developer-php-noida/"
+  "https://${HOST}/careers/senior-mern-stack-developer-logistics-noida/"
+  # Cluster A-D blog posts
+  "https://${HOST}/blog/one-partner-every-stack-why-horizontal-coverage-beats-multiple-vendors/"
+  "https://${HOST}/blog/when-generalist-remote-engineer-beats-specialist/"
+  "https://${HOST}/blog/who-maintains-your-software-after-agency-leaves/"
+  "https://${HOST}/blog/legacy-code-remote-engineer-takeover/"
+  # Cluster E - healthcare
+  "https://${HOST}/blog/how-to-find-healthcare-software-development-company/"
+  "https://${HOST}/blog/ehr-software-development-build-vs-buy-vs-team/"
+  "https://${HOST}/blog/hipaa-compliant-app-development-requirements/"
+  "https://${HOST}/blog/healthcare-mobile-app-development-clinicians-patients/"
+  # Cluster F - logistics
+  "https://${HOST}/blog/what-to-look-for-logistics-software-development-company/"
+  "https://${HOST}/blog/ai-in-logistics-where-it-earns-its-keep/"
+  "https://${HOST}/blog/fleet-management-software-development-dedicated-team-vs-vendor/"
+  "https://${HOST}/blog/supply-chain-software-development-scope-team-logistics-platform/"
 )
 
 # Build JSON payload
@@ -176,3 +199,4 @@ for engine in "${ENGINES[@]}"; do
 done
 
 echo "[IndexNow] Done. ${#URLS[@]} URLs submitted to ${#ENGINES[@]} engines."
+echo "[Google] No action needed — Google discovers new URLs via sitemap.xml in robots.txt. The sitemap ping endpoint was deprecated by Google in June 2023."
