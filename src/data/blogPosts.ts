@@ -71,6 +71,10 @@ import onePartnerEveryStackWhyHorizontalCoverageBeatsMultipleVendors from "./blo
 import whenGeneralistRemoteEngineerBeatsSpecialist from "./blog/when-generalist-remote-engineer-beats-specialist";
 import whoMaintainsYourSoftwareAfterAgencyLeaves from "./blog/who-maintains-your-software-after-agency-leaves";
 import legacyCodeRemoteEngineerTakeover from "./blog/legacy-code-remote-engineer-takeover";
+import howToFindHealthcareSoftwareDevelopmentCompany from "./blog/how-to-find-healthcare-software-development-company";
+import ehrSoftwareDevelopmentBuildVsBuyVsTeam from "./blog/ehr-software-development-build-vs-buy-vs-team";
+import hipaaCompliantAppDevelopmentRequirements from "./blog/hipaa-compliant-app-development-requirements";
+import healthcareMobileAppDevelopmentCliniciansPatients from "./blog/healthcare-mobile-app-development-clinicians-patients";
 
 export type { BlogPost, BlogFAQ };
 
@@ -157,4 +161,8 @@ export const blogPosts: BlogPost[] = [
   whenGeneralistRemoteEngineerBeatsSpecialist,
   whoMaintainsYourSoftwareAfterAgencyLeaves,
   legacyCodeRemoteEngineerTakeover,
+  howToFindHealthcareSoftwareDevelopmentCompany,
+  ehrSoftwareDevelopmentBuildVsBuyVsTeam,
+  hipaaCompliantAppDevelopmentRequirements,
+  healthcareMobileAppDevelopmentCliniciansPatients,
 ];
