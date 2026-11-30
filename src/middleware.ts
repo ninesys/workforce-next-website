@@ -1,9 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
 
-const AI_DEV = "/hire/ai-developers/";
-const FRONTEND = "/hire/frontend-engineers/";
-const BACKEND = "/hire/backend-engineers/";
-const UNITY = "/hire/unity-developers/";
 // EPI = legacy Employee Productivity Intelligence product. Removed 2026-05-15.
 // The SethAI product page it redirected to was itself removed 2026-11-05
 // (off-vision cleanup), so this now lands on the homepage.
@@ -13,27 +9,27 @@ const EPI = "/";
 // strips the slash from the incoming request so both /foo and /foo/ hit.
 const EXACT: Record<string, string> = {
   // Old hire slugs
-  "/how-to-hire-developers-in-india": AI_DEV,
-  "/hire-ai-developers": AI_DEV,
-  "/hire-dedicated-developers": AI_DEV,
-  "/hire-mobile-app-developers": FRONTEND,
-  "/hire-software-developers-india": BACKEND,
-  "/hire-software-testers": BACKEND,
-  "/hire-an-ai-developer": AI_DEV,
-  "/hire-dedicated-llm-developers": AI_DEV,
-  "/hire-android-developer": "/hire/android-developers/",
-  "/hire-unity-developer": UNITY,
-  "/how-to-hire-mobile-app-developers": FRONTEND,
-  "/it-staffing-companies-in-india": BACKEND,
-  "/cost-to-hire-a-software-developer": BACKEND,
-  "/how-to-hire-a-full-stack-developer": BACKEND,
-  "/hire-python-developers": BACKEND,
-  "/hire-react-developers": FRONTEND,
-  "/hire-remote-developers": AI_DEV,
-  "/hire-specialized-developers": AI_DEV,
-  "/complete-guide-to-hiring-developers": AI_DEV,
-  "/hire-data-and-ai-experts": AI_DEV,
-  "/hire-frontend-developers": FRONTEND,
+  "/how-to-hire-developers-in-india": "/hire/developers/",
+  "/hire-ai-developers": "/hire/developers/",
+  "/hire-dedicated-developers": "/hire/developers/",
+  "/hire-mobile-app-developers": "/hire/developers/",
+  "/hire-software-developers-india": "/hire/developers/",
+  "/hire-software-testers": "/hire/developers/",
+  "/hire-an-ai-developer": "/hire/developers/",
+  "/hire-dedicated-llm-developers": "/hire/developers/",
+  "/hire-android-developer": "/hire/developers/",
+  "/hire-unity-developer": "/hire/developers/",
+  "/how-to-hire-mobile-app-developers": "/hire/developers/",
+  "/it-staffing-companies-in-india": "/hire/developers/",
+  "/cost-to-hire-a-software-developer": "/hire/developers/",
+  "/how-to-hire-a-full-stack-developer": "/hire/developers/",
+  "/hire-python-developers": "/hire/developers/",
+  "/hire-react-developers": "/hire/developers/",
+  "/hire-remote-developers": "/hire/developers/",
+  "/hire-specialized-developers": "/hire/developers/",
+  "/complete-guide-to-hiring-developers": "/hire/developers/",
+  "/hire-data-and-ai-experts": "/hire/developers/",
+  "/hire-frontend-developers": "/hire/developers/",
 
   // Retired talent-shop differentiator pages (deleted 2026-06-20 in 4-service repositioning)
   "/ai-native-india": "/india-handled/",
@@ -102,19 +98,16 @@ const EXACT: Record<string, string> = {
   // Retired off-vision automation-consulting content (staffing/fleet/HR
   // clusters), pruned 2026-09-14 per vision-alignment-audit.md. All had
   // near-zero clicks despite several ranking page 1.
-  "/blog/10-workflows-every-staffing-agency-should-automate-2026":
-    "/hire/automation-consultants/",
-  "/blog/automate-bullhorn-with-n8n-staffing-agency-guide": "/hire/automation-consultants/",
-  "/blog/automate-staffing-agency-with-n8n-case-study-2026":
-    "/hire/automation-consultants/",
-  "/blog/bullhorn-jobadder-crelate-automation-comparison-2026":
-    "/hire/automation-consultants/",
-  "/blog/recruiter-admin-cost-calculator-2026": "/hire/automation-consultants/",
-  "/blog/ai-workflow-automation-fleet-companies-2026": "/hire/automation-consultants/",
-  "/blog/logistics-3pl-tech-challenges-2026": "/hire/automation-consultants/",
-  "/blog/osrm-vs-google-maps-vs-mapbox-routing-engine-2026": "/hire/automation-consultants/",
-  "/blog/route-optimization-algorithms-3pl-fleet-platforms": "/hire/automation-consultants/",
-  "/blog/hr-document-automation-small-business-2026": "/hire/automation-consultants/",
+  "/blog/10-workflows-every-staffing-agency-should-automate-2026": "/hire/developers/",
+  "/blog/automate-bullhorn-with-n8n-staffing-agency-guide": "/hire/developers/",
+  "/blog/automate-staffing-agency-with-n8n-case-study-2026": "/hire/developers/",
+  "/blog/bullhorn-jobadder-crelate-automation-comparison-2026": "/hire/developers/",
+  "/blog/recruiter-admin-cost-calculator-2026": "/hire/developers/",
+  "/blog/ai-workflow-automation-fleet-companies-2026": "/hire/developers/",
+  "/blog/logistics-3pl-tech-challenges-2026": "/hire/developers/",
+  "/blog/osrm-vs-google-maps-vs-mapbox-routing-engine-2026": "/hire/developers/",
+  "/blog/route-optimization-algorithms-3pl-fleet-platforms": "/hire/developers/",
+  "/blog/hr-document-automation-small-business-2026": "/hire/developers/",
   "/blog/page2": "/blog/",
   "/blog/page4": "/blog/",
 
@@ -166,6 +159,44 @@ const EXACT: Record<string, string> = {
   "/blog/which-finance-ops-tasks-to-automate-first": "/ai-automation-agency/",
   "/blog/which-internal-ops-tasks-to-automate-first": "/ai-automation-agency/",
   "/blog/ai-agent-vs-hiring-human-how-to-decide": "/blog/",
+
+  // Consolidated hire pages (2026-11-30) — all individual hire/* pages merged into /hire/developers/
+  "/hire/ai-developers": "/hire/developers/",
+  "/hire/android-developers": "/hire/developers/",
+  "/hire/automation-consultants": "/hire/developers/",
+  "/hire/aws-developers": "/hire/developers/",
+  "/hire/backend-engineers": "/hire/developers/",
+  "/hire/chatbot-developers": "/hire/developers/",
+  "/hire/cloud-cost-engineer": "/hire/developers/",
+  "/hire/computer-vision-developers": "/hire/developers/",
+  "/hire/data-engineers": "/hire/developers/",
+  "/hire/devops-engineers": "/hire/developers/",
+  "/hire/fastapi-developers": "/hire/developers/",
+  "/hire/flutter-developers": "/hire/developers/",
+  "/hire/fractional-project-manager": "/hire/developers/",
+  "/hire/frontend-engineers": "/hire/developers/",
+  "/hire/fullstack-developers": "/hire/developers/",
+  "/hire/generative-ai-developers": "/hire/developers/",
+  "/hire/ios-developers": "/hire/developers/",
+  "/hire/java-developers": "/hire/developers/",
+  "/hire/langchain-developers": "/hire/developers/",
+  "/hire/mcp-developers": "/hire/developers/",
+  "/hire/mlops-engineers": "/hire/developers/",
+  "/hire/mobile-app-developers": "/hire/developers/",
+  "/hire/nlp-developers": "/hire/developers/",
+  "/hire/nodejs-developers": "/hire/developers/",
+  "/hire/php-developers": "/hire/developers/",
+  "/hire/product-engineers": "/hire/developers/",
+  "/hire/python-developers": "/hire/developers/",
+  "/hire/qa-testers": "/hire/developers/",
+  "/hire/rag-developers": "/hire/developers/",
+  "/hire/react-native-developers": "/hire/developers/",
+  "/hire/shopify-developers": "/hire/developers/",
+  "/hire/software-architects": "/hire/developers/",
+  "/hire/software-engineers": "/hire/developers/",
+  "/hire/unity-developers": "/hire/developers/",
+  "/hire/vibe-code-engineer": "/hire/developers/",
+  "/hire/wordpress-developers": "/hire/developers/",
 };
 
 // Prefix redirects: if the pathname starts with `prefix + "/"`, redirect to `target`.
