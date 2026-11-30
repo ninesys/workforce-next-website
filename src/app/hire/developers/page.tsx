@@ -11,9 +11,9 @@ import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Hire Dedicated Developers: Every Stack, One Partner",
+  title: "Hire Dedicated Developers from India",
   description:
-    "Hire pre-vetted dedicated developers from India. Full-stack, AI/ML, backend, mobile, DevOps, and QA engineers who integrate into your team and ship from week one.",
+    "Pre-vetted dedicated developers from India. Full-stack, AI/ML, backend, mobile, DevOps, and QA engineers who integrate into your team and ship from week one.",
   keywords: [
     "hire dedicated developers india",
     "hire coders india",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     ...ogDefaults("/hire/developers/"),
     images: [ogImageUrl("Hire Dedicated Developers")],
-    title: "Hire Dedicated Developers: Every Stack, One Partner",
+    title: "Hire Dedicated Developers from India",
     description:
       "Pre-vetted engineers from India. Full-stack, AI/ML, backend, mobile, DevOps, QA. Integrated into your team from week one.",
   },

@@ -33,10 +33,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/aeo-seo-for-saas/`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/ai-developers-who-build-ai/`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/hire-data-analysts-engineers/`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${baseUrl}/hire/developers/`, lastModified: now, changeFrequency: "monthly", priority: 1.0 },
-    // Industry pages
-    { url: `${baseUrl}/industries/healthcare/`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${baseUrl}/industries/logistics/`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     // Core pages
     { url: `${baseUrl}/how-we-work/`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/why-teams-stay/`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },

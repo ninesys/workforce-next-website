@@ -10,9 +10,9 @@ import {
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Nearshore Software Development Company, India",
+  title: "Nearshore Software Development, India",
   description:
-    "Workforce Next is an India-based nearshore software development company serving US, UK, and EU clients. Dedicated engineering teams with 4+ hours daily overlap, SethAI-matched to your stack and industry.",
+    "India-based nearshore software development for US, UK, and EU clients. Dedicated engineering teams with 4+ hours daily overlap, matched to your stack and industry.",
   keywords: [
     "nearshore software development companies",
     "nearshore software development india",
@@ -23,8 +23,8 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/nearshore-software-development/"),
-    images: [ogImageUrl("Nearshore Software Development Company, India")],
-    title: "Nearshore Software Development Company, India",
+    images: [ogImageUrl("Nearshore Software Development, India")],
+    title: "Nearshore Software Development, India",
     description:
       "India-based nearshore software development. Dedicated engineering teams with daily timezone overlap for US, UK, and EU clients. SethAI-matched engineers.",
   },

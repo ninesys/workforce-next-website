@@ -8,9 +8,9 @@ import { generateJobPostingSchema } from "@/lib/jsonLd";
 import { jobOpenings } from "@/data/jobOpenings";
 
 export const metadata: Metadata = {
-  title: "Careers at Workforce Next - Join Our Engineering Team",
+  title: "Careers at Workforce Next",
   description:
-    "Join Workforce Next. We are hiring AI engineers, full-stack developers, data engineers, and more. Remote-first, ownership-driven, real engineering work.",
+    "Hiring AI engineers, full-stack developers, data engineers, and QA testers. Remote-first, ownership-driven engineering work on AI automation and product development.",
   keywords: [
     "careers workforce next",
     "AI developer jobs India",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     ...ogDefaults("/careers/"),
     images: ["/images/og-default.png"],
-    title: "Careers at Workforce Next - Join Our Engineering Team",
+    title: "Careers at Workforce Next",
     description:
       "Join Workforce Next. Remote-first, ownership-driven engineering work on AI, data, and cloud projects.",
   },

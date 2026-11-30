@@ -11,9 +11,9 @@ import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Engineering Teams for Healthcare Software Companies",
+  title: "Engineering Teams for Healthcare Companies",
   description:
-    "Dedicated engineers and QA testers for healthcare software companies. Web, mobile, AI, and device integration. HIPAA-aware. Ship faster without rebuilding your team.",
+    "Dedicated engineers and QA testers for healthcare software companies. Web, mobile, AI, EHR integration, HIPAA-aware. Ship faster without rebuilding your team.",
   keywords: [
     "engineering teams for healthcare software companies",
     "dedicated engineers healthcare",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/industries/healthcare/"),
-    images: [ogImageUrl("Engineering Teams for Healthcare Software Companies")],
-    title: "Engineering Teams for Healthcare Software Companies",
+    images: [ogImageUrl("Engineering Teams for Healthcare Companies")],
+    title: "Engineering Teams for Healthcare Companies",
     description:
       "Dedicated engineers and QA testers for healthcare software companies. Web, mobile, AI, EHR integration, and device communication. HIPAA-aware from day one.",
   },

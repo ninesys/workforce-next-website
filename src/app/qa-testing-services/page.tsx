@@ -12,7 +12,7 @@ import { FAQ } from "@/types";
 export const metadata: Metadata = {
   title: "Software Quality Assurance Services",
   description:
-    "Workforce Next provides software quality assurance services including manual testing, test automation, performance testing, and QA outsourcing from India. Dedicated QA teams for funded startups and product companies.",
+    "Dedicated QA teams from India for funded startups and product companies. Manual testing, test automation, performance testing, and QA outsourcing.",
   keywords: [
     "software quality assurance services",
     "software test automation companies",

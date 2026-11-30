@@ -11,9 +11,9 @@ import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Engineering Teams for Logistics and Supply Chain Companies",
+  title: "Engineering Teams for Logistics Companies",
   description:
-    "Dedicated engineers and QA testers for logistics and supply chain companies. TMS and WMS integration, mobile apps, AI automation, and IoT device communication. Ship features faster.",
+    "Dedicated engineers and QA testers for logistics companies. TMS and WMS integration, mobile apps, AI automation, and IoT device communication. Ship features faster.",
   keywords: [
     "engineering teams for logistics companies",
     "logistics software development companies",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     ...ogDefaults("/industries/logistics/"),
     images: [ogImageUrl("Engineering Teams for Logistics Companies")],
-    title: "Engineering Teams for Logistics and Supply Chain Companies",
+    title: "Engineering Teams for Logistics Companies",
     description:
       "Dedicated engineers and QA testers for logistics companies. TMS, WMS, mobile apps, AI automation, and IoT device integration. Engineers who know supply chain.",
   },

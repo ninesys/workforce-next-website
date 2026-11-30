@@ -89,6 +89,14 @@ export function generateWebSiteSchema() {
     name: siteMetadata.name,
     url: siteMetadata.url,
     description: siteMetadata.description,
+    potentialAction: {
+      "@type": "SearchAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: `${siteMetadata.url}/blog/?q={search_term_string}`,
+      },
+      "query-input": "required name=search_term_string",
+    },
   };
 }
 

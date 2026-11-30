@@ -9,9 +9,9 @@ import {
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
-  title: "India Handled | What's Covered Under Managed Staff Augmentation",
+  title: "India Handled: Managed Staff Augmentation",
   description:
-    "Every operational and statutory line on the India side, covered under one invoice: PF, gratuity, GST, FEMA, equipment, and IP assignment. Plus the embedded engineering manager model and typical pod structure.",
+    "PF, gratuity, GST, FEMA, equipment, and IP assignment under one invoice. The operating model behind managed staff augmentation from India, including the embedded engineering manager model.",
   keywords: [
     "managed staff augmentation India",
     "India PF GST FEMA compliance",
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/india-handled/"),
-    images: [ogImageUrl("India Handled | What's Covered Under Managed Staff Augmentation")],
-    title: "India Handled | What's Covered Under Managed Staff Augmentation",
+    images: [ogImageUrl("India Handled: Managed Staff Augmentation")],
+    title: "India Handled: Managed Staff Augmentation",
     description:
       "PF, gratuity, GST, FEMA, equipment, and IP, all under one invoice. The operating model behind managed staff augmentation from India.",
   },

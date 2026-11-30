@@ -6,9 +6,9 @@ import { generateBreadcrumbSchema, generateFAQPageSchema } from "@/lib/jsonLd";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Why Developers Stay | Offshore Developer Retention",
+  title: "Why Developers Stay: Offshore Retention",
   description:
-    "The average offshore developer engagement lasts 4 to 6 months. Ours average 18+ months. Here is the engagement structure that actually keeps dedicated developers on your team.",
+    "The average offshore engagement lasts 4 to 6 months. Ours average 18+ months. The engagement structure that actually keeps dedicated developers on your team.",
   keywords: [
     "developer retention",
     "offshore developer retention",
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/why-teams-stay/"),
-    images: [ogImageUrl("Why Developers Stay | Offshore Developer Retention")],
-    title: "Why Developers Stay | Offshore Developer Retention",
+    images: [ogImageUrl("Why Developers Stay: Offshore Retention")],
+    title: "Why Developers Stay: Offshore Retention",
     description:
       "Industry average engagement: 4 to 6 months. Ours: 18+ months. The structure behind the difference.",
   },

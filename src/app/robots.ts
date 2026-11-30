@@ -18,8 +18,11 @@ export default function robots(): MetadataRoute.Robots {
     "Google-Extended",
     "PerplexityBot",
     "ClaudeBot",
+    "anthropic-ai",
     "Amazonbot",
     "Applebot-Extended",
+    "OAI-SearchBot",
+    "Grokbot",
   ];
 
   return {

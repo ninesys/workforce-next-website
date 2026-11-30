@@ -12,7 +12,7 @@ import { FAQ } from "@/types";
 export const metadata: Metadata = {
   title: "AI Automation Agency for Technical Founders",
   description:
-    "Workforce Next is an AI automation agency built for technical founders. We harden vibe-coded apps, build AI agents and workflows, and provide dedicated engineering teams screened by SethAI.",
+    "AI automation agency for technical founders. We build AI agents, workflow automation, and harden vibe-coded apps. Dedicated engineers screened by SethAI.",
   keywords: [
     "ai automation agency",
     "ai agent development company",
