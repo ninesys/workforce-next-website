@@ -11,25 +11,33 @@ import { siteMetadata, ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Engineering Teams for Healthcare Companies",
+  title: "Healthcare Software Development Company",
   description:
-    "Dedicated engineers and QA testers for healthcare software companies. Web, mobile, AI, EHR integration, HIPAA-aware. Ship faster without rebuilding your team.",
+    "Healthcare software development company with dedicated engineers for EHR and FHIR integration, HIPAA-aware apps, telemedicine, and healthcare IoT.",
   keywords: [
+    "healthcare software development company",
+    "custom software development for healthcare",
+    "healthcare app development company",
+    "telemedicine software development company",
+    "hipaa compliant software development",
+    "ehr integration services",
+    "fhir integration services",
+    "hl7 integration services",
+    "healthcare iot solutions",
+    "iot in healthcare",
+    "internet of medical things iomt",
+    "remote patient monitoring software development",
     "engineering teams for healthcare software companies",
     "dedicated engineers healthcare",
-    "healthcare software development team",
-    "hipaa compliant app development",
-    "ehr software development",
-    "healthcare mobile app development",
     "ai automation for healthcare",
     "healthcare workflow automation",
   ],
   openGraph: {
     ...ogDefaults("/industries/healthcare/"),
-    images: [ogImageUrl("Engineering Teams for Healthcare Companies")],
-    title: "Engineering Teams for Healthcare Companies",
+    images: [ogImageUrl("Healthcare Software Development Company")],
+    title: "Healthcare Software Development Company",
     description:
-      "Dedicated engineers and QA testers for healthcare software companies. Web, mobile, AI, EHR integration, and device communication. HIPAA-aware from day one.",
+      "Dedicated engineers for healthcare software: EHR and FHIR integration, HIPAA-aware apps, telemedicine, AI automation, and healthcare IoT software.",
   },
   alternates: { canonical: "https://wfnext.com/industries/healthcare/" },
 };
@@ -67,6 +75,56 @@ const useCases = [
   },
 ];
 
+const softwareWeBuild = [
+  {
+    title: "Custom healthcare software",
+    description:
+      "Custom software development for healthcare providers, digital health startups, and health-tech platforms: web platforms, patient portals, and internal tools.",
+  },
+  {
+    title: "Healthcare app development",
+    description:
+      "Patient and clinician mobile apps in React Native and Flutter, with offline support and HIPAA-aware data handling.",
+    href: "/blog/healthcare-mobile-app-development-clinicians-patients/",
+    linkLabel: "Healthcare mobile app guide",
+  },
+  {
+    title: "EHR, FHIR and HL7 integration",
+    description:
+      "Connect your product to Epic, Cerner, or athenahealth with FHIR R4 APIs, HL7 interfaces, and custom middleware.",
+    href: "/blog/ehr-software-development-build-vs-buy-vs-team/",
+    linkLabel: "EHR build vs buy vs team",
+  },
+  {
+    title: "Telemedicine platforms",
+    description:
+      "Engineering for telehealth products: video visits, scheduling, intake, messaging, and clinician workflows.",
+  },
+  {
+    title: "HIPAA-compliant software development",
+    description:
+      "BAA-ready environments, access control by default, encryption, and audit logs built in from day one.",
+    href: "/blog/hipaa-compliant-app-development-requirements/",
+    linkLabel: "HIPAA requirements guide",
+  },
+  {
+    title: "AI automation for healthcare",
+    description:
+      "Prior authorization, clinical documentation, patient communication, and coding assistance agents.",
+    href: "/ai-automation-agency/",
+    linkLabel: "AI automation services",
+  },
+];
+
+const iotCapabilities = [
+  "IoMT device-to-cloud data ingestion: secure device communication, queues, and retry handling",
+  "Remote patient monitoring (RPM) software: patient apps, clinician dashboards, and alert rules",
+  "Time-series data pipelines (InfluxDB, TimescaleDB) for vitals and sensor data",
+  "IoT device management platforms: provisioning, device status, and update workflows",
+  "Interoperability: push device data into the EHR through FHIR and HL7",
+  "Security and HIPAA controls: encryption in transit and at rest, access control, and audit logs",
+];
+
 const howWeWork = [
   "We do not hand over a prototype and disappear. The engineers we place stay on and iterate as your workflows evolve.",
   "We work in HIPAA-aware environments. BAA-ready, access control by default, audit logs built in from day one.",
@@ -76,12 +134,34 @@ const engineerTypes = [
   "Web and infrastructure engineers for cloud-hosted healthcare platforms",
   "Full-stack product engineers for web and mobile healthcare applications",
   "Mobile engineers (React Native, Flutter) for patient and clinician apps",
+  "IoT and data engineers for device integration, time-series pipelines, and remote patient monitoring",
   "AI and ML engineers for clinical NLP, document processing, and automation",
   "Full-stack engineers with FHIR, HL7, and EHR integration experience",
   "QA engineers experienced with regulated software and HIPAA compliance testing",
 ];
 
 const faqItems: FAQ[] = [
+  {
+    question: "What does a healthcare software development company do?",
+    answer:
+      "A healthcare software development company designs and builds software for providers, payers, and health-tech startups: EHR integrations, patient and clinician apps, telehealth platforms, data pipelines, and automation, all under HIPAA. We do this with dedicated engineers who embed in your team instead of a fixed-scope handover.",
+    category: "hiring",
+    categoryLabel: "Hiring",
+  },
+  {
+    question: "Can you build healthcare IoT and remote patient monitoring software?",
+    answer:
+      "Yes, on the software side: device-to-cloud data ingestion, time-series pipelines, clinician dashboards, alerting, and EHR integration through FHIR and HL7. We do not manufacture devices or provide regulatory clearance, so your device and regulatory teams keep ownership of that.",
+    category: "ai",
+    categoryLabel: "AI",
+  },
+  {
+    question: "Which healthcare integrations and standards do you work with?",
+    answer:
+      "FHIR R4 and HL7 interfaces, and EHRs including Epic, Cerner, and athenahealth. For other systems we scope the integration before committing to a timeline.",
+    category: "ai",
+    categoryLabel: "AI",
+  },
   {
     question: "Do your engineers understand HIPAA?",
     answer:
@@ -121,8 +201,8 @@ const faqItems: FAQ[] = [
 
 export default function HealthcarePage() {
   const serviceSchema = generateServiceSchema(
-    "Healthcare AI Automation",
-    "AI agents and workflow automation for healthcare founders: prior auth, clinical documentation, patient communication, and EHR integration.",
+    "Healthcare Software Development",
+    "Dedicated engineers for healthcare software: EHR and FHIR integration, HIPAA-aware apps, telemedicine, healthcare IoT, and AI automation for prior auth and clinical documentation.",
     `${siteMetadata.url}/industries/healthcare/`
   );
 
@@ -130,7 +210,7 @@ export default function HealthcarePage() {
     { name: "Home", url: siteMetadata.url },
     { name: "Industries", url: `${siteMetadata.url}/industries/` },
     {
-      name: "Healthcare AI",
+      name: "Healthcare Software Development",
       url: `${siteMetadata.url}/industries/healthcare/`,
     },
   ]);
@@ -159,19 +239,93 @@ export default function HealthcarePage() {
             HEALTHCARE
           </Badge>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-dark-900 dark:text-dark-50 leading-tight">
-            Engineering Teams for Healthcare Software Companies
+            Healthcare Software Development Company: Dedicated Engineering Teams
           </h1>
           <p className="mt-4 text-lg text-dark-700 dark:text-dark-200 max-w-2xl leading-relaxed">
             Dedicated engineers and QA testers who embed in your team and ship.
-            Web infrastructure, product and mobile apps, AI automation, EHR
-            integration, and device-to-software communication. HIPAA-aware from
-            day one.
+            Custom software development for healthcare: web platforms, healthcare
+            app development, telemedicine, AI automation, EHR integration with
+            FHIR and HL7, and healthcare IoT software. HIPAA-aware from day one.
           </p>
           <div className="mt-8">
             <Button href="/contact/" size="lg">
               Talk to us
             </Button>
           </div>
+        </div>
+      </section>
+
+      {/* What we build */}
+      <section className="section-padding bg-white dark:bg-dark-900">
+        <div className="container-custom">
+          <h2 className="text-2xl md:text-3xl font-extrabold text-dark-900 dark:text-dark-50 text-center mb-12">
+            What healthcare software do we develop?
+          </h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {softwareWeBuild.map((item) => (
+              <div
+                key={item.title}
+                className="p-6 rounded-xl bg-primary-50 dark:bg-dark-800 border border-primary-100 dark:border-dark-700 hover:shadow-card transition-all"
+              >
+                <h3 className="font-bold text-dark-900 dark:text-dark-50 mb-2">
+                  {item.title}
+                </h3>
+                <p className="text-sm text-dark-600 dark:text-dark-200 leading-relaxed">
+                  {item.description}
+                </p>
+                {item.href && (
+                  <Link
+                    href={item.href}
+                    className="mt-3 inline-block text-sm text-primary-600 dark:text-primary-400 underline underline-offset-2"
+                  >
+                    {item.linkLabel}
+                  </Link>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Healthcare IoT */}
+      <section id="healthcare-iot" className="scroll-mt-28 section-padding bg-primary-50 dark:bg-dark-800">
+        <div className="container-custom max-w-3xl">
+          <h2 className="text-2xl md:text-3xl font-extrabold text-dark-900 dark:text-dark-50 mb-4">
+            Can you build healthcare IoT and remote patient monitoring software?
+          </h2>
+          <p className="text-dark-600 dark:text-dark-200 leading-relaxed mb-4">
+            Healthcare IoT, also called the Internet of Medical Things (IoMT), is
+            the network of connected medical devices, wearables, and sensors that
+            send patient data to software systems. We provide the engineers for
+            the software side of healthcare IoT solutions: ingestion, pipelines,
+            dashboards, patient apps, and EHR integration.
+          </p>
+          <ul className="space-y-3 mb-6">
+            {iotCapabilities.map((cap) => (
+              <li
+                key={cap}
+                className="flex gap-3 text-dark-600 dark:text-dark-200 leading-relaxed"
+              >
+                <span
+                  aria-hidden
+                  className="mt-2 h-1.5 w-1.5 rounded-full bg-primary-500 flex-shrink-0"
+                />
+                <span>{cap}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="text-sm text-dark-500 dark:text-dark-300">
+            We do not manufacture devices or provide regulatory clearance. Your
+            device and regulatory teams keep ownership of that, and our engineers
+            work inside your process. Building a connected-device product?{" "}
+            <Link
+              href="/contact/"
+              className="text-primary-600 dark:text-primary-400 underline underline-offset-2"
+            >
+              Talk to us
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
