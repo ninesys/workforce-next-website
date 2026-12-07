@@ -16,7 +16,7 @@ const post: BlogPost = {
 
 <p>The OWASP LLM Top 10 is a list of the ten most critical security risks for applications that use Large Language Models. It is updated by the OWASP GenAI Security Project and is the de facto reference cited in vendor questionnaires, SOC 2 readiness assessments, and AI-specific risk frameworks like the <a href="https://www.nist.gov/itl/ai-risk-management-framework" rel="noopener">NIST AI Risk Management Framework</a>.</p>
 
-<p>The list is technology-neutral. It applies whether your stack is OpenAI plus LangChain, self-hosted Llama, or a multi-vendor RAG pipeline. We hire and place AI engineers across all of these stacks; see <a href="/hire/ai-developers/">our AI developer pillar</a> for the broader role definition.</p>
+<p>The list is technology-neutral. It applies whether your stack is OpenAI plus LangChain, self-hosted Llama, or a multi-vendor RAG pipeline. We hire and place AI engineers across all of these stacks; see <a href="/hire/developers/#ai-developers">our AI developer pillar</a> for the broader role definition.</p>
 
 <h2>What is the implementation checklist for each risk?</h2>
 
@@ -148,7 +148,7 @@ const post: BlogPost = {
 <li><strong>Product / UX</strong> owns LLM09 (overreliance). This is interface design.</li>
 </ul>
 
-<p>If your team is too small to staff each role, an AI developer pod from <a href="/hire/ai-developers/">Workforce Next</a> typically pairs an LLM application engineer with a fractional security reviewer for the first 90 days of any production launch. The same pattern works for <a href="/hire/rag-developers/">RAG-specific engagements</a> and <a href="/hire/langchain-developers/">LangChain-heavy stacks</a>.</p>
+<p>If your team is too small to staff each role, an AI developer pod from <a href="/hire/developers/#ai-developers">Workforce Next</a> typically pairs an LLM application engineer with a fractional security reviewer for the first 90 days of any production launch. The same pattern works for <a href="/hire/developers/#ai-developers">RAG-specific engagements</a> and <a href="/hire/developers/#ai-developers">LangChain-heavy stacks</a>.</p>
 
 <h2>Where do most teams fail this checklist on first audit?</h2>
 

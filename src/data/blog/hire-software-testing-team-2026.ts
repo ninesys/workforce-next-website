@@ -10,7 +10,7 @@ const post: BlogPost = {
     "Hire a software testing team (a pod of 3 to 5 engineers) when the test surface area is larger than one tester can hold, when you need parallel automation work plus exploratory manual coverage, or when 24/7 release coverage matters. The 2026 default mix is 1 SDET lead plus 2 to 3 SDETs plus 1 manual or exploratory tester for any team running multi-platform releases. A 3-person India-based testing pod typically costs roughly what a single fully loaded US senior tester costs. The hiring implication: do not hire testers one at a time when you actually need a team.",
   body: `<p>The "hire a software testing team" search query is a clearer signal than "hire a software tester." Buyers who type the team variant know they have a multi-person problem: a release pipeline with parallel automation work, a regression surface that grew past what one person can run, or a 24/7 product that needs continuous coverage. This post is the honest 2026 buyer guide for that decision: when a team beats a single tester, what shape the team should take, and how to budget for it.</p>
 
-<p>Read alongside our <a href="/hire/qa-testers/">QA engineers and testers page</a> for the production-shape view of how we staff testing pods.</p>
+<p>Read alongside our <a href="/hire/developers/#qa-engineers">QA engineers and testers page</a> for the production-shape view of how we staff testing pods.</p>
 
 <h2>When does a software testing team beat hiring a single tester?</h2>
 
@@ -91,7 +91,7 @@ const post: BlogPost = {
   <li><strong>Manual collaboration.</strong> Ask how they work with the manual tester on the team. Strong candidates describe a feedback loop where manual sessions feed automation backlog. Weak ones treat the two roles as separate.</li>
 </ul>
 
-<p>For our own placements, every SDET is screened by SethAI on these six signals plus the longevity layer that determines whether the engineer stays past the first three months. The full hiring breakdown is on our <a href="/hire/qa-testers/">QA engineers and testers page</a>.</p>
+<p>For our own placements, every SDET is screened by SethAI on these six signals plus the longevity layer that determines whether the engineer stays past the first three months. The full hiring breakdown is on our <a href="/hire/developers/#qa-engineers">QA engineers and testers page</a>.</p>
 
 <h2>What testing stack does the modern pod ship in 2026?</h2>
 

@@ -13,7 +13,7 @@ import { FAQ } from "@/types";
 export const metadata: Metadata = {
   title: "Engineering Teams for Logistics Companies",
   description:
-    "Dedicated engineers and QA testers for logistics companies. TMS and WMS integration, mobile apps, AI automation, and IoT device communication. Ship features faster.",
+    "Dedicated engineers and QA testers for logistics companies. TMS and WMS integration, mobile apps, AI automation, and IoT device communication.",
   keywords: [
     "engineering teams for logistics companies",
     "logistics software development companies",

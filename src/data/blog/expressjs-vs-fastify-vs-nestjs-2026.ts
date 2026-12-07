@@ -10,7 +10,7 @@ const post: BlogPost = {
   tldr: "Express is still the safest pick for small services, BFFs, and legacy code. Fastify wins when raw throughput and schema-first validation matter. NestJS wins for enterprise codebases that need modular structure, dependency injection, and consistency across many engineers. Most teams end up with NestJS for new domain services and Express or Fastify on the edges.",
   body: `<p>Pick the wrong Node.js framework and you pay for it for years. The three frameworks worth taking seriously in 2026 are Express, Fastify, and NestJS. Each one is a real choice with a real fit. This post is the comparison we hand to engineering leaders before they greenfield a Node.js service.</p>
 
-<p>If you already know which framework you want and need engineers, see <a href="/hire/nodejs-developers/">our Node.js hiring page</a>. For broader context on the role, read <a href="/blog/nodejs-developer-role-enterprise-applications-2026/">the role of a Node.js developer in enterprise applications</a>.</p>
+<p>If you already know which framework you want and need engineers, see <a href="/hire/developers/#nodejs-react">our Node.js hiring page</a>. For broader context on the role, read <a href="/blog/nodejs-developer-role-enterprise-applications-2026/">the role of a Node.js developer in enterprise applications</a>.</p>
 
 <h2>What does each framework actually give you?</h2>
 
@@ -131,7 +131,7 @@ const post: BlogPost = {
 </tbody>
 </table>
 
-<p>Fastify is the smallest pool but the gap is closing. NestJS has become the default for new enterprise services and most senior Node.js engineers we screen are comfortable in it. If you are hiring rather than choosing a framework for your own team, our <a href="/hire/nodejs-developers/">Node.js developers</a> come pre-screened across all three, so the framework decision does not have to happen before the hiring one. For benchmark detail by seniority, see our <a href="/blog/hire-nodejs-developers-from-india-2026/">India hiring guide</a>.</p>
+<p>Fastify is the smallest pool but the gap is closing. NestJS has become the default for new enterprise services and most senior Node.js engineers we screen are comfortable in it. If you are hiring rather than choosing a framework for your own team, our <a href="/hire/developers/#nodejs-react">Node.js developers</a> come pre-screened across all three, so the framework decision does not have to happen before the hiring one. For benchmark detail by seniority, see our <a href="/blog/hire-nodejs-developers-from-india-2026/">India hiring guide</a>.</p>
 
 <h2>How do they fit microservices and serverless?</h2>
 
@@ -186,7 +186,7 @@ const post: BlogPost = {
 
 <h2>Where does Workforce Next help?</h2>
 
-<p>We place Node.js engineers fluent in all three. Most senior placements default to NestJS for new enterprise work and can move comfortably across Express and Fastify when the codebase demands it. If you want help picking the right framework for your service or staffing one you have already chosen, see <a href="/hire/nodejs-developers/">our Node.js hiring page</a> or <a href="/contact/">talk to us about your stack</a>.</p>`,
+<p>We place Node.js engineers fluent in all three. Most senior placements default to NestJS for new enterprise work and can move comfortably across Express and Fastify when the codebase demands it. If you want help picking the right framework for your service or staffing one you have already chosen, see <a href="/hire/developers/#nodejs-react">our Node.js hiring page</a> or <a href="/contact/">talk to us about your stack</a>.</p>`,
   category: "engineering",
   categoryLabel: "Engineering",
   author: "Gaurav",

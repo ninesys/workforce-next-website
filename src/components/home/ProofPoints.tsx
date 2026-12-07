@@ -19,7 +19,7 @@ const proofPoints = [
     title: "Added a dedicated vibe-code engineering role",
     description:
       "We built out a Vibe-Code Optimisation Engineer specialism because founders kept showing up with the same gap: a working app that was never hardened or architected to scale.",
-    link: { href: "/hire/vibe-code-engineer/", label: "See the role" },
+    link: { href: "/hire/developers/#nodejs-react", label: "See the role" },
   },
 ];
 

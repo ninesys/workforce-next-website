@@ -28,10 +28,10 @@ const post: BlogPost = {
 <p>Still the highest-volume category by a wide margin, driven by US startups and SMEs that need to ship a product without spending six months on hiring. The most common stacks in 2026 outsourcing engagements:</p>
 
 <ul>
-  <li><strong>Frontend:</strong> React, Next.js, TypeScript. Tailwind plus shadcn/ui has become the default product UI stack. <a href="/hire/frontend-engineers/">Frontend engineers</a> are the most common single-role hire we see.</li>
-  <li><strong>Backend:</strong> Node.js (Express, Fastify, NestJS), Python (FastAPI, Django), Go, and an increasing share of Bun for new projects. <a href="/hire/backend-engineers/">Backend engineers</a> close behind frontend in volume.</li>
+  <li><strong>Frontend:</strong> React, Next.js, TypeScript. Tailwind plus shadcn/ui has become the default product UI stack. <a href="/hire/developers/#nodejs-react">Frontend engineers</a> are the most common single-role hire we see.</li>
+  <li><strong>Backend:</strong> Node.js (Express, Fastify, NestJS), Python (FastAPI, Django), Go, and an increasing share of Bun for new projects. <a href="/hire/developers/#backend-developers">Backend engineers</a> close behind frontend in volume.</li>
   <li><strong>Mobile:</strong> Flutter for cross-platform, Swift for iOS-first, Kotlin for Android-first, React Native still common in startups that already have web React expertise.</li>
-  <li><strong>Full-stack:</strong> A single engineer who can ship a thin slice end to end. Most early-stage startups want one or two of these. <a href="/hire/fullstack-developers/">Full-stack developers</a> have the fastest hiring cycle in the offshore market.</li>
+  <li><strong>Full-stack:</strong> A single engineer who can ship a thin slice end to end. Most early-stage startups want one or two of these. <a href="/hire/developers/#nodejs-react">Full-stack developers</a> have the fastest hiring cycle in the offshore market.</li>
 </ul>
 
 <p>The buyer profile is consistent: a US founder or small product team that needs to ship a working MVP in four to eight weeks, or a Series A or B startup adding a second or third engineer to an existing team. The argument for offshore here is speed of hire (48 hours versus three to six months in-house) and unit economics that allow a longer runway.</p>
@@ -48,16 +48,16 @@ const post: BlogPost = {
   <li><strong>SRE and Follow-the-Sun:</strong> The biggest driver in this category. A US team with on-call burnout problems pairs an India-based SRE pod for the night shift, so US engineers do not get paged at 3 a.m. The economics are simple: 24/7 coverage with two pods is cheaper than one US team running themselves into the ground.</li>
 </ul>
 
-<p>If you already know you want a dedicated platform engineer, the <a href="/hire/devops-engineers/">DevOps engineers</a> page covers how we staff this work, including Follow-the-Sun SRE pods. If you are wondering why this specific role got so much harder to fill, <a href="/blog/why-devops-hiring-got-harder-2026/">why DevOps hiring got harder in 2026</a> covers what changed and what to screen for. For pure cost-reduction engagements, the <a href="/hire/cloud-cost-engineer/">cloud cost engineer</a> path is the cleaner starting point.</p>
+<p>If you already know you want a dedicated platform engineer, the <a href="/hire/developers/#devops-engineers">DevOps engineers</a> page covers how we staff this work, including Follow-the-Sun SRE pods. If you are wondering why this specific role got so much harder to fill, <a href="/blog/why-devops-hiring-got-harder-2026/">why DevOps hiring got harder in 2026</a> covers what changed and what to screen for. For pure cost-reduction engagements, the <a href="/hire/developers/#devops-engineers">cloud cost engineer</a> path is the cleaner starting point.</p>
 
 <h3>3. Data and AI engineers</h3>
 
 <p>The category that did not exist as a meaningful outsourcing line item in 2022 and is now arguably the second largest after web/mobile by deal value. Three sub-roles dominate:</p>
 
 <ul>
-  <li><strong>Data pipeline engineers.</strong> Ingestion, transformation, vector store population, and the unglamorous data-cleaning work that every AI product depends on. The <a href="/hire/data-engineers/">data engineers</a> page covers this in detail.</li>
-  <li><strong>AI and ML engineers.</strong> RAG pipelines, fine-tuning, evaluation harnesses, and production deployment. <a href="/hire/ai-developers/">AI developers</a> are the highest-rate offshore role we see, and demand is outstripping supply globally.</li>
-  <li><strong>LLM integrators and MCP server developers.</strong> The newest sub-role. As Anthropic's Model Context Protocol becomes the default way agents talk to internal systems, companies need engineers who can stand up MCP servers, expose internal APIs to LLM clients safely, and build the agent layer on top. We staff this work through our dedicated <a href="/hire/mcp-developers/">MCP developers</a>, often paired with <a href="/hire/langchain-developers/">LangChain</a> and <a href="/hire/rag-developers/">RAG developer</a> engagements.</li>
+  <li><strong>Data pipeline engineers.</strong> Ingestion, transformation, vector store population, and the unglamorous data-cleaning work that every AI product depends on. The <a href="/hire-data-analysts-engineers/">data engineers</a> page covers this in detail.</li>
+  <li><strong>AI and ML engineers.</strong> RAG pipelines, fine-tuning, evaluation harnesses, and production deployment. <a href="/hire/developers/#ai-developers">AI developers</a> are the highest-rate offshore role we see, and demand is outstripping supply globally.</li>
+  <li><strong>LLM integrators and MCP server developers.</strong> The newest sub-role. As Anthropic's Model Context Protocol becomes the default way agents talk to internal systems, companies need engineers who can stand up MCP servers, expose internal APIs to LLM clients safely, and build the agent layer on top. We staff this work through our dedicated <a href="/hire/developers/#ai-developers">MCP developers</a>, often paired with <a href="/hire/developers/#ai-developers">LangChain</a> and <a href="/hire/developers/#ai-developers">RAG developer</a> engagements.</li>
 </ul>
 
 <p>The argument for offshore here is twofold: cost (a senior US AI engineer commands the highest fully loaded cost tier of any role in this post), and supply. Even if you have the budget, you may not be able to find five mid or senior AI engineers in your local market on any reasonable timeline. India and parts of Eastern Europe have built the deepest pools globally outside the FAANG-funded US enclave.</p>
@@ -73,7 +73,7 @@ const post: BlogPost = {
   <li>CI integration so tests fail builds, not next-day Slack messages.</li>
 </ul>
 
-<p>The <a href="/hire/qa-testers/">QA engineers</a> page covers the current offering, and the SDET-specific work flows through the same intake. SDETs in India and Eastern Europe have built deep automation expertise; they are less common in LATAM.</p>
+<p>The <a href="/hire/developers/#qa-engineers">QA engineers</a> page covers the current offering, and the SDET-specific work flows through the same intake. SDETs in India and Eastern Europe have built deep automation expertise; they are less common in LATAM.</p>
 
 <h2>How much does outsourcing actually save in 2026?</h2>
 

@@ -16,7 +16,7 @@ const post: BlogPost = {
 
 <p>AI coding tools optimize for "does this feature work when I test it," not "does this feature survive when 10,000 bots hit it at once." That is not a criticism of the tools, it is a reflection of what they were prompted to do. A form that submits successfully in a browser during development says nothing about whether it rejects a 50MB payload, rate-limits repeated submissions, or resists an automated script filling it out a thousand times a minute.</p>
 
-<p>The result is a predictable pattern: vibe-coded apps that look complete and behave completely differently under adversarial or high-volume conditions, because nobody asked the AI to think adversarially. Someone has to add that thinking after the fact. That is the job description of a <a href="/hire/vibe-code-engineer/">vibe-code optimisation engineer</a>, and it is a different skill than writing the original feature.</p>
+<p>The result is a predictable pattern: vibe-coded apps that look complete and behave completely differently under adversarial or high-volume conditions, because nobody asked the AI to think adversarially. Someone has to add that thinking after the fact. That is the job description of a <a href="/hire/developers/#nodejs-react">vibe-code optimisation engineer</a>, and it is a different skill than writing the original feature.</p>
 
 <h2>What is a reusable component library and why does it matter for speed and security?</h2>
 
@@ -100,7 +100,7 @@ const post: BlogPost = {
 
 <h2>What does Workforce Next's production-readiness process look like?</h2>
 
-<p>Our <a href="/hire/vibe-code-engineer/">vibe-code optimisation engineers</a> run exactly this process on founder codebases that were built fast and now need to hold up under real usage. The engagement typically starts with an audit against the checklist above, not a rewrite proposal, because most vibe-coded apps have a genuinely solid product underneath, they just need the invisible layer added before launch.</p>
+<p>Our <a href="/hire/developers/#nodejs-react">vibe-code optimisation engineers</a> run exactly this process on founder codebases that were built fast and now need to hold up under real usage. The engagement typically starts with an audit against the checklist above, not a rewrite proposal, because most vibe-coded apps have a genuinely solid product underneath, they just need the invisible layer added before launch.</p>
 
 <p>What that looks like in practice: build the shared, protected component library first, add rate limiting and bot protection (honeypot plus Turnstile) at every public entry point, close the input validation and secrets gaps a manual review turns up, and load test before go-live. The goal is a codebase that still feels like the one your team already knows, with the missing production layer added on top, not replaced underneath it.</p>
 

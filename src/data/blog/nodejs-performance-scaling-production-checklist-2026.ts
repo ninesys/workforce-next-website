@@ -10,7 +10,7 @@ const post: BlogPost = {
   tldr: "Most Node.js performance problems come from blocking the event loop, undersized connection pools, missing caches, or unbounded concurrency. The fix order is: measure first, fix the event loop, fix the database, then scale horizontally with clustering or Kubernetes. Worker threads only help for CPU-bound work. APM, event loop lag alarms, and proper p99 latency targets matter more than micro-optimizations.",
   body: `<p>Node.js performance is a solved problem when you respect the runtime. It is a daily fire when you do not. This checklist is what we hand engineers when they take over an underperforming Node.js service in production. It is built from real incidents, not benchmarks.</p>
 
-<p>If you need engineers who already know this material, see <a href="/hire/nodejs-developers/">our Node.js hiring page</a>. For broader context on the role, read <a href="/blog/nodejs-developer-role-enterprise-applications-2026/">the role of a Node.js developer in enterprise applications</a>.</p>
+<p>If you need engineers who already know this material, see <a href="/hire/developers/#nodejs-react">our Node.js hiring page</a>. For broader context on the role, read <a href="/blog/nodejs-developer-role-enterprise-applications-2026/">the role of a Node.js developer in enterprise applications</a>.</p>
 
 <h2>What does "fast enough" actually mean for your service?</h2>
 
@@ -166,7 +166,7 @@ const post: BlogPost = {
 
 <h2>Where does Workforce Next help?</h2>
 
-<p>We place Node.js engineers who have rescued underperforming production services and built ones that hold up at scale. Most have shipped clustering, observability, queue-based async, and database tuning in production. If you have a Node.js service that is not meeting its targets, see <a href="/hire/nodejs-developers/">our Node.js hiring page</a>. If the bottleneck is infrastructure rather than application code (cluster autoscaling, load balancer tuning, CI/CD pipelines), our <a href="/hire/devops-engineers/">DevOps engineers</a> cover that side. Or <a href="/contact/">talk to us about your performance issue</a>.</p>`,
+<p>We place Node.js engineers who have rescued underperforming production services and built ones that hold up at scale. Most have shipped clustering, observability, queue-based async, and database tuning in production. If you have a Node.js service that is not meeting its targets, see <a href="/hire/developers/#nodejs-react">our Node.js hiring page</a>. If the bottleneck is infrastructure rather than application code (cluster autoscaling, load balancer tuning, CI/CD pipelines), our <a href="/hire/developers/#devops-engineers">DevOps engineers</a> cover that side. Or <a href="/contact/">talk to us about your performance issue</a>.</p>`,
   category: "engineering",
   categoryLabel: "Engineering",
   author: "Gaurav",

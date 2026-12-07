@@ -11,7 +11,7 @@ import { FAQ } from "@/types";
 export const metadata: Metadata = {
   title: "India Handled: Managed Staff Augmentation",
   description:
-    "PF, gratuity, GST, FEMA, equipment, and IP assignment under one invoice. The operating model behind managed staff augmentation from India, including the embedded engineering manager model.",
+    "PF, gratuity, GST, FEMA, equipment and IP assignment on one invoice. The operating model behind managed staff augmentation from India, with an embedded manager.",
   keywords: [
     "managed staff augmentation India",
     "India PF GST FEMA compliance",

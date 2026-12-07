@@ -11,7 +11,7 @@ const post: BlogPost = {
     "A modern Android developer JD in 2026 leads with Kotlin and Jetpack Compose, expects Coroutines and Flow fluency, demands shipped Play Console delivery experience, and treats accessibility (TalkBack, Dynamic Type) as a release blocker. Java is now a maintenance skill, not a hiring requirement. Senior Android developers in India cost a fraction of an equivalent fully loaded US hire. Screen on production track record, not framework certifications. Use the JD template in this post as a starting point.",
   body: `<p>The Android developer job description that worked in 2020 actively repels strong 2026 candidates. "Java required, Kotlin a plus" reads as "this team is five years behind." "Strong knowledge of XML layouts" reads as "we have not migrated to Compose." Senior Android engineers entering the market in 2026 filter on these signals before they read the salary line.</p>
 
-<p>This post is the honest hiring guide for an Android developer in 2026: what the JD should actually say, the skills that matter, a copy-paste template you can adapt today, the interview loop that catches real fluency vs tutorial knowledge, what to pay, and the red flags that should disqualify a candidate. Read alongside our <a href="/hire/android-developers/">Android developers page</a> for the production-shape view of how we screen.</p>
+<p>This post is the honest hiring guide for an Android developer in 2026: what the JD should actually say, the skills that matter, a copy-paste template you can adapt today, the interview loop that catches real fluency vs tutorial knowledge, what to pay, and the red flags that should disqualify a candidate. Read alongside our <a href="/hire/developers/#mobile-developers">Android developers page</a> for the production-shape view of how we screen.</p>
 
 <h2>What does a 2026 Android developer job description actually look like?</h2>
 
@@ -165,7 +165,7 @@ const post: BlogPost = {
   <li><strong>Engagement model.</strong> Full-time dedicated, fractional, or pod. The JD reads differently for each. A fractional 20-hour-a-week engagement asks for senior judgment with structured async-first work; a full-time dedicated asks for daily standups and embedded team behavior.</li>
 </ul>
 
-<p>If you are hiring an Indian Android developer specifically, the <a href="/hire/android-developers/">hire Android developers page</a> covers our screening process, engagement models, and the SethAI match report we ship for every shortlist.</p>
+<p>If you are hiring an Indian Android developer specifically, the <a href="/hire/developers/#mobile-developers">hire Android developers page</a> covers our screening process, engagement models, and the SethAI match report we ship for every shortlist.</p>
 
 <h2>Final word</h2>
 

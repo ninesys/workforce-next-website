@@ -2,7 +2,7 @@ import type { BlogPost } from "./types";
 
 const post: BlogPost = {
   body: `<p>Hiring an AI developer in 2026 is harder than hiring a regular backend engineer. The field moves faster than the interview process can keep up with. Most question banks you find online are either stale (asking about RNNs in a transformer-native world) or pointlessly abstract (derive the attention equation by hand). Neither tells you whether the candidate can actually build something that works in production.</p>
-<p>At Workforce Next we screen AI developers every week, both for our own <a href="/hire/ai-developers/">AI developer engagements</a> and for dedicated <a href="/hire/rag-developers/">RAG</a> and <a href="/hire/langchain-developers/">LangChain</a> roles. Here is the question framework we actually use and why each layer matters.</p>
+<p>At Workforce Next we screen AI developers every week, both for our own <a href="/hire/developers/#ai-developers">AI developer engagements</a> and for dedicated <a href="/hire/developers/#ai-developers">RAG</a> and <a href="/hire/developers/#ai-developers">LangChain</a> roles. Here is the question framework we actually use and why each layer matters.</p>
 
 <h2>Skip these first</h2>
 <p>Before getting into what to ask, here is what to stop asking:</p>

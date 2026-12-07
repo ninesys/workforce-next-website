@@ -10,7 +10,7 @@ const post: BlogPost = {
   tldr: "Production Node.js microservices in 2026 typically run on NestJS or Fastify, communicate over gRPC or message queues like Kafka and SQS, and are deployed on Kubernetes or serverless. The patterns that survive are: clean module boundaries, contract-first APIs, async work on dedicated queues, OpenTelemetry across every hop, and circuit breakers between services. The patterns that fail are shared databases, synchronous chains across more than three services, and microservices that should have been one monolith.",
   body: `<p>Node.js is now the default runtime for new microservices in many enterprise estates. The combination of fast iteration, cheap async I/O, and a large hiring pool is hard to beat for product backends. But microservices break in expensive ways when teams skip the patterns that hold them together. This guide is what we recommend to engineering leaders building or rescuing a Node.js microservices estate in 2026.</p>
 
-<p>If you need engineers who can build this for you, see <a href="/hire/nodejs-developers/">our Node.js hiring page</a> or read <a href="/blog/nodejs-developer-role-enterprise-applications-2026/">the role of a Node.js developer in enterprise applications</a>.</p>
+<p>If you need engineers who can build this for you, see <a href="/hire/developers/#nodejs-react">our Node.js hiring page</a> or read <a href="/blog/nodejs-developer-role-enterprise-applications-2026/">the role of a Node.js developer in enterprise applications</a>.</p>
 
 <h2>When should you actually use microservices?</h2>
 
@@ -136,7 +136,7 @@ const post: BlogPost = {
 <li><strong>CI/CD on GitHub Actions or GitLab</strong>, with automated test, lint, type check, dependency scan, container scan, and progressive deployment.</li>
 </ul>
 
-<p>Most teams running this stack eventually need someone dedicated to the Kubernetes, Terraform, and CI/CD side rather than splitting it across the backend team. See <a href="/hire/devops-engineers/">our DevOps hiring page</a> if that is the gap, or <a href="/blog/why-devops-hiring-got-harder-2026/">why this specific role has gotten harder to fill in 2026</a> if you are still deciding whether to hire for it.</p>
+<p>Most teams running this stack eventually need someone dedicated to the Kubernetes, Terraform, and CI/CD side rather than splitting it across the backend team. See <a href="/hire/developers/#devops-engineers">our DevOps hiring page</a> if that is the gap, or <a href="/blog/why-devops-hiring-got-harder-2026/">why this specific role has gotten harder to fill in 2026</a> if you are still deciding whether to hire for it.</p>
 
 <h2>What are the most common mistakes we see?</h2>
 
@@ -153,7 +153,7 @@ const post: BlogPost = {
 
 <h2>Where does Workforce Next help?</h2>
 
-<p>We place Node.js engineers who have shipped microservices in production at enterprise scale. Most have built or rescued NestJS estates, set up gRPC and Kafka pipelines, and run on Kubernetes or serverless in production for years. If you want to staff a microservices initiative, see <a href="/hire/nodejs-developers/">our Node.js hiring page</a> or <a href="/contact/">talk to us about your architecture</a>.</p>`,
+<p>We place Node.js engineers who have shipped microservices in production at enterprise scale. Most have built or rescued NestJS estates, set up gRPC and Kafka pipelines, and run on Kubernetes or serverless in production for years. If you want to staff a microservices initiative, see <a href="/hire/developers/#nodejs-react">our Node.js hiring page</a> or <a href="/contact/">talk to us about your architecture</a>.</p>`,
   category: "engineering",
   categoryLabel: "Engineering",
   author: "Gaurav",

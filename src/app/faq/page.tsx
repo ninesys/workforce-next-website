@@ -7,13 +7,13 @@ import { ogDefaults } from "@/data/siteMetadata";
 import { generateFAQPageSchema } from "@/lib/jsonLd";
 
 export const metadata: Metadata = {
-  title: "FAQ",
+  title: "Hiring Dedicated Developers FAQ",
   description:
-    "Answers to common questions about hiring dedicated developers, engagement models, SethAI matching, and how Workforce Next works.",
+    "Answers to common questions about hiring dedicated developers from India: engagement models, how fast engineers start, SethAI matching, and replacement terms.",
   openGraph: {
     ...ogDefaults("/faq/"),
     images: ["/images/og-default.png"],
-    title: "FAQ | Workforce Next",
+    title: "Hiring Dedicated Developers FAQ | Workforce Next",
     description:
       "Answers to common questions about hiring dedicated developers and how Workforce Next works.",
   },

@@ -8,9 +8,9 @@ import { generateJobPostingSchema } from "@/lib/jsonLd";
 import { jobOpenings } from "@/data/jobOpenings";
 
 export const metadata: Metadata = {
-  title: "Careers at Workforce Next",
+  title: { absolute: "Careers at Workforce Next" },
   description:
-    "Hiring AI engineers, full-stack developers, data engineers, and QA testers. Remote-first, ownership-driven engineering work on AI automation and product development.",
+    "Hiring AI engineers, full-stack developers, data engineers and QA testers. Remote-first, ownership-driven engineering work on AI automation and products.",
   keywords: [
     "careers workforce next",
     "AI developer jobs India",
@@ -106,6 +106,23 @@ export default function CareersPage() {
             We are always looking for talented engineers, designers, and problem
             solvers who want to work on AI and cloud projects that make a real
             difference. No fluff roles. Real engineering.
+          </p>
+          <p className="mt-6 text-sm text-dark-500 dark:text-dark-300">
+            Looking to hire engineers instead?{" "}
+            <Link
+              href="/hire/developers/"
+              className="text-primary-600 dark:text-primary-400 underline underline-offset-2"
+            >
+              Hire dedicated developers from India
+            </Link>{" "}
+            or{" "}
+            <Link
+              href="/contact/"
+              className="text-primary-600 dark:text-primary-400 underline underline-offset-2"
+            >
+              talk to us
+            </Link>
+            .
           </p>
         </div>
       </section>

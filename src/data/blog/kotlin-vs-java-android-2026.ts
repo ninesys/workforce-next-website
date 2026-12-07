@@ -11,7 +11,7 @@ const post: BlogPost = {
     "Use Kotlin for almost every new Android project in 2026. Google has been Kotlin-first for over six years, the modern Android toolchain (Compose, Coroutines, Hilt, kotlinx.serialization) assumes it, and the hiring market follows. Java is the right call only when you are extending a large legacy Java codebase that does not yet justify migration, when your build tooling depends on Java-only annotation processors that have not been ported, or when your team is exclusively Java-trained and a rewrite is a worse use of time than continuing. The hiring implication: in 2026, screen Android candidates for Kotlin fluency first; treat Java as a maintenance skill.",
   body: `<p>The Kotlin vs Java conversation should have ended in 2019 when Google made Kotlin the official preferred language for Android. In practice it has not, because legacy Java codebases are everywhere, hiring posts still default to "Java required" out of habit, and engineering teams keep deferring the migration because it never feels urgent enough. This post is the honest 2026 decision, written for engineering leaders who are about to hire an Android developer or kick off new work and want to make the call once and move on.</p>
 
-<p>Read alongside our <a href="/hire/android-developers/">Android developers page</a> for the production-shape view of what we ship in each language.</p>
+<p>Read alongside our <a href="/hire/developers/#mobile-developers">Android developers page</a> for the production-shape view of what we ship in each language.</p>
 
 <h2>What is the actual difference between Kotlin and Java for Android in 2026?</h2>
 
@@ -82,7 +82,7 @@ const post: BlogPost = {
   <li><strong>Java-only Android specialists are still hireable for legacy maintenance work, but the market is shrinking.</strong> The remaining bench is smaller and tends to be either legacy-focused contractors or developers who never made the jump.</li>
 </ul>
 
-<p>For our own placements, we treat Kotlin fluency as the default screening signal for Android engineers and Java as a maintenance skill the candidate may also have. The full hiring breakdown is on the <a href="/hire/android-developers/">Android developers page</a>.</p>
+<p>For our own placements, we treat Kotlin fluency as the default screening signal for Android engineers and Java as a maintenance skill the candidate may also have. The full hiring breakdown is on the <a href="/hire/developers/#mobile-developers">Android developers page</a>.</p>
 
 <h2>What does the production Android stack look like in 2026?</h2>
 

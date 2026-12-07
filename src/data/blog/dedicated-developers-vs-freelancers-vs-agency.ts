@@ -135,7 +135,7 @@ const post: BlogPost = {
 
 <p>We deploy all three models. We do not push founders toward whichever is most lucrative for us; we push them toward whichever fits the work. The scoping call is free and the proposal includes our honest read on which model is right.</p>
 
-<p>If you know you need ongoing engineering capacity in a specific stack, see <a href="/hire/fullstack-developers/">our full-stack developers page</a> or <a href="/hire/ai-developers/">our AI developers page</a> for the dedicated developer engagement. If your work is a fixed-scope project that needs end-to-end delivery, that is an agency engagement and the discovery call is the way in.</p>
+<p>If you know you need ongoing engineering capacity in a specific stack, see <a href="/hire/developers/#nodejs-react">our full-stack developers page</a> or <a href="/hire/developers/#ai-developers">our AI developers page</a> for the dedicated developer engagement. If your work is a fixed-scope project that needs end-to-end delivery, that is an agency engagement and the discovery call is the way in.</p>
 
 <p>If you are weighing humans against AI agents for the same work, our <a href="/blog/ai-agent-vs-hiring-human-how-to-decide/">decision guide on AI agents vs hiring a human</a> covers that question. If you are still figuring out the stack you would even hire for, our <a href="/blog/how-to-choose-tech-stack-for-saas/">tech stack decision guide</a> walks the six questions that decide it.</p>
 

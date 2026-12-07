@@ -10,7 +10,7 @@ const post: BlogPost = {
   tldr: "Most enterprise web app outsourcing projects fail on three things: vague scope, weak IP and security clauses in the MSA, and no embedded technical owner on the customer side. The fix is a one-page brief, a tight vendor shortlist (3 max), a paid trial week, an MSA with explicit IP assignment + DPDP/GDPR + audit rights, and a fractional CTO or staff engineer on your side who owns architecture decisions. Pick vendors who say no to bad scope. Avoid vendors who promise everything in 8 weeks.",
   body: `<p>Outsourcing enterprise web application development is a high-leverage move when done well and a 12-month write-off when done badly. The difference is rarely the vendor's coding ability. It is almost always the procurement process, the contract, and whether anyone on your side actually owns the technical relationship.</p>
 
-<p>This post is a playbook built from dozens of enterprise web app engagements we have run or rescued. If you want the broader scope-and-architecture context, read our <a href="/blog/enterprise-web-application-development-complete-guide-2026/">complete guide to enterprise web application development</a> first. If you are ready to staff the build, see <a href="/hire/fullstack-developers/">our full-stack developers</a>, <a href="/hire/backend-engineers/">backend engineers</a>, and <a href="/india-handled/">our managed offshore team model</a>.</p>
+<p>This post is a playbook built from dozens of enterprise web app engagements we have run or rescued. If you want the broader scope-and-architecture context, read our <a href="/blog/enterprise-web-application-development-complete-guide-2026/">complete guide to enterprise web application development</a> first. If you are ready to staff the build, see <a href="/hire/developers/#nodejs-react">our full-stack developers</a>, <a href="/hire/developers/#backend-developers">backend engineers</a>, and <a href="/india-handled/">our managed offshore team model</a>.</p>
 
 <h2>When does outsourcing actually make sense?</h2>
 
@@ -203,7 +203,7 @@ const post: BlogPost = {
 
 <p>We run a managed dedicated team model out of India for enterprise customers in the US, UK, EU, and APAC. Every engagement includes named senior engineers, an embedded engineering manager, source code in your repo from day one, GST and FEMA-compliant invoicing, IP assignment chain documented, and a paid trial week before commitment.</p>
 
-<p>If you are scoping an outsourced enterprise web app build and want a partner who pushes back on bad scope, see <a href="/india-handled/">our India Handled model</a>, browse <a href="/hire/fullstack-developers/">full-stack developers</a> or <a href="/hire/backend-engineers/">backend engineers</a>, or <a href="/contact/">talk to us about your project</a>. We will tell you honestly whether outsourcing is the right move and which structure fits your case.</p>`,
+<p>If you are scoping an outsourced enterprise web app build and want a partner who pushes back on bad scope, see <a href="/india-handled/">our India Handled model</a>, browse <a href="/hire/developers/#nodejs-react">full-stack developers</a> or <a href="/hire/developers/#backend-developers">backend engineers</a>, or <a href="/contact/">talk to us about your project</a>. We will tell you honestly whether outsourcing is the right move and which structure fits your case.</p>`,
   category: "engineering",
   categoryLabel: "Engineering",
   author: "Gaurav",

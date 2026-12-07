@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ogDefaults } from "@/data/siteMetadata";
+import { ogDefaults, ogImageUrl } from "@/data/siteMetadata";
 import BlogClient from "./BlogClient";
 
 export const metadata: Metadata = {
@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     ...ogDefaults("/blog/"),
+    images: [ogImageUrl("Blog: AI, Engineering & Remote Teams")],
     title: "Blog: AI, Engineering & Remote Teams",
     description:
       "Practical guides on AI automation, hiring dedicated engineers from India, and building remote teams.",

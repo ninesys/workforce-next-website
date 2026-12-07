@@ -166,7 +166,7 @@ const post: BlogPost = {
 <li><strong>Mathematical computing</strong>: Python, R, or Julia for data science workflows</li>
 </ul>
 
-<p>Our <a href="/hire/backend-engineers/">backend engineering team</a> can help you evaluate the right technology choice based on your specific requirements and existing infrastructure.</p>
+<p>Our <a href="/hire/developers/#backend-developers">backend engineering team</a> can help you evaluate the right technology choice based on your specific requirements and existing infrastructure.</p>
 
 <h2>How do you screen and interview Node.js developers effectively?</h2>
 

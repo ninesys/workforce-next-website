@@ -9,7 +9,7 @@ const post: BlogPost = {
   tldr: "Most Node.js security incidents in 2026 trace back to a small set of causes: missing input validation, JWT misuse, prototype pollution, SSRF in webhook handlers, and supply-chain compromise via npm. The fix is layered: validate everything with zod or class-validator, treat JWTs as session tokens not bearer truth, lock down dependencies with lockfiles and SCA, and run dependency and container scans on every build. None of this is exotic. Most teams skip it.",
   body: `<p>Node.js security in production is a discipline, not a feature. The runtime itself is reasonable. The npm ecosystem, the patterns engineers learn from tutorials, and the speed at which teams ship are what create most incidents. This checklist is OWASP-aligned and built from the actual incidents we have seen across enterprise Node.js codebases in 2025 and 2026.</p>
 
-<p>If you need engineers who already work this way, see <a href="/hire/nodejs-developers/">our Node.js hiring page</a>. For our broader AI-era security work, read our <a href="/blog/owasp-llm-top-10-implementation-checklist-2026/">OWASP LLM Top 10 implementation checklist</a> and <a href="/blog/prompt-injection-defense-production-llm-apps-2026/">prompt injection defense guide</a>.</p>
+<p>If you need engineers who already work this way, see <a href="/hire/developers/#nodejs-react">our Node.js hiring page</a>. For our broader AI-era security work, read our <a href="/blog/owasp-llm-top-10-implementation-checklist-2026/">OWASP LLM Top 10 implementation checklist</a> and <a href="/blog/prompt-injection-defense-production-llm-apps-2026/">prompt injection defense guide</a>.</p>
 
 <h2>What is the actual threat model for an enterprise Node.js service?</h2>
 
@@ -143,7 +143,7 @@ const post: BlogPost = {
 
 <h2>Where does Workforce Next help?</h2>
 
-<p>We place Node.js engineers who treat security as part of their job, not as a separate team's problem. Most have shipped production code with input validation, JWT and session design, dependency hygiene, and SSRF defenses already wired in. If you want help raising the security baseline of your Node.js estate, see <a href="/hire/nodejs-developers/">our Node.js hiring page</a> or <a href="/contact/">talk to us about your stack</a>.</p>`,
+<p>We place Node.js engineers who treat security as part of their job, not as a separate team's problem. Most have shipped production code with input validation, JWT and session design, dependency hygiene, and SSRF defenses already wired in. If you want help raising the security baseline of your Node.js estate, see <a href="/hire/developers/#nodejs-react">our Node.js hiring page</a> or <a href="/contact/">talk to us about your stack</a>.</p>`,
   category: "engineering",
   categoryLabel: "Engineering",
   author: "Gaurav",

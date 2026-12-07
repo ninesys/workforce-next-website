@@ -177,7 +177,7 @@ const post: BlogPost = {
 <ul>
 <li><strong>Pair programming with security focus</strong>: Two developers review code together with security checklists</li>
 <li><strong>Outsourced security audits</strong>: Quarterly penetration testing plus annual code audits from specialized firms</li>
-<li><strong>Pre-vetted development teams</strong>: <a href="/hire/ai-developers/">Hiring experienced developers</a> who already follow secure coding practices</li>
+<li><strong>Pre-vetted development teams</strong>: <a href="/hire/developers/#ai-developers">Hiring experienced developers</a> who already follow secure coding practices</li>
 </ul>
 
 <p>The biggest mistake: implementing AI code review before you have established manual security review processes. AI enhances existing security practices but cannot create a security culture from scratch.</p>
@@ -199,7 +199,7 @@ const post: BlogPost = {
 
 <p>Time budget: expect 2 to 3 months of tuning before AI code review reaches optimal accuracy for your specific codebase and security requirements.</p>
 
-<p>If you are building an enterprise development team that needs secure AI-assisted code review, <a href="/contact/">talk to us</a>. We will match you with <a href="/hire/ai-developers/">senior AI developers from India</a> who understand both security best practices and AI toolchain integration. Our pre-vetted developers have experience implementing AI code review with proper governance controls, and we can start a paid trial week within 48 hours.</p>`,
+<p>If you are building an enterprise development team that needs secure AI-assisted code review, <a href="/contact/">talk to us</a>. We will match you with <a href="/hire/developers/#ai-developers">senior AI developers from India</a> who understand both security best practices and AI toolchain integration. Our pre-vetted developers have experience implementing AI code review with proper governance controls, and we can start a paid trial week within 48 hours.</p>`,
   category: "hiring",
   categoryLabel: "Hiring & Teams",
   author: "Gaurav",

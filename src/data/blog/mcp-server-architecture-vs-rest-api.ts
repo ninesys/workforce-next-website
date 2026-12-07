@@ -97,7 +97,7 @@ const post: BlogPost = {
 
 <h2>Final word</h2>
 
-<p>MCP and REST are not competing standards, they answer different questions. REST answers "how does a developer call my system." MCP answers "how does a model discover and call my system without custom integration code per client." Most teams end up with both: a REST API doing the same job it always did, and an MCP server sitting in front of a subset of it, translating for whichever LLM client needs access this quarter. If you are scoping your first MCP server and want a second set of eyes on the architecture before you build, <a href="/contact/">talk to us</a>, or see what a dedicated build looks like on the <a href="/hire/mcp-developers/">hire MCP developers</a> page.</p>`,
+<p>MCP and REST are not competing standards, they answer different questions. REST answers "how does a developer call my system." MCP answers "how does a model discover and call my system without custom integration code per client." Most teams end up with both: a REST API doing the same job it always did, and an MCP server sitting in front of a subset of it, translating for whichever LLM client needs access this quarter. If you are scoping your first MCP server and want a second set of eyes on the architecture before you build, <a href="/contact/">talk to us</a>, or see what a dedicated build looks like on the <a href="/hire/developers/#ai-developers">hire MCP developers</a> page.</p>`,
   category: "engineering",
   categoryLabel: "Engineering",
   author: "Gaurav",

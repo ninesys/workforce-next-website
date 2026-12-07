@@ -258,7 +258,7 @@ const post: BlogPost = {
 
 <p>We sit firmly in the managed dedicated team category. SethAI is our AI matching engine. It does the sourcing, skills validation, context matching, and bias auditing. Our human engineering managers do the parts AI cannot: the interview, the onboarding, the weekly 1:1, and the retention work that keeps developers from churning at month four.</p>
 
-<p>If you want to see this in action, browse our <a href="/hire/ai-developers/">AI developers</a>, <a href="/hire/nodejs-developers/">Node.js developers</a>, or <a href="/hire/fullstack-developers/">full-stack developers</a> hire pages. For the operational model, see <a href="/india-handled/">India Handled</a>. To compare us directly to the marketplaces and matching engines, see <a href="/blog/toptal-vs-andela-vs-turing-vs-workforcenext-comparison-2026/">Toptal vs Andela vs Turing vs Workforce Next</a>. When you are ready to talk specifics, <a href="/contact/">tell us about your hire</a> and we will return a shortlist in 48 hours.</p>`,
+<p>If you want to see this in action, browse our <a href="/hire/developers/#ai-developers">AI developers</a>, <a href="/hire/developers/#nodejs-react">Node.js developers</a>, or <a href="/hire/developers/#nodejs-react">full-stack developers</a> hire pages. For the operational model, see <a href="/india-handled/">India Handled</a>. To compare us directly to the marketplaces and matching engines, see <a href="/blog/toptal-vs-andela-vs-turing-vs-workforcenext-comparison-2026/">Toptal vs Andela vs Turing vs Workforce Next</a>. When you are ready to talk specifics, <a href="/contact/">tell us about your hire</a> and we will return a shortlist in 48 hours.</p>`,
   category: "hiring",
   categoryLabel: "Hiring & Teams",
   author: "Gaurav",

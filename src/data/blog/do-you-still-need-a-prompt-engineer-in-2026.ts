@@ -22,7 +22,7 @@ const post: BlogPost = {
 <p><strong>Building a prompt library or internal tool used across many teams.</strong> Large companies with fifty LLM features across the product need a standards-setter. This role is often called "AI platform lead" or "LLM ops lead" rather than prompt engineer, but the shape of the work is the same.</p>
 
 <h2>When is an AI developer the better choice?</h2>
-<p>Almost every other scenario. If you are a small startup building a single LLM-powered product, an <a href="/hire/ai-developers/">AI developer</a> can do the full stack: prompts, evals, retrieval, orchestration, and production deployment. Hiring a prompt engineer separately creates handoff seams, and you end up paying two salaries for a job one senior person could do.</p>
+<p>Almost every other scenario. If you are a small startup building a single LLM-powered product, an <a href="/hire/developers/#ai-developers">AI developer</a> can do the full stack: prompts, evals, retrieval, orchestration, and production deployment. Hiring a prompt engineer separately creates handoff seams, and you end up paying two salaries for a job one senior person could do.</p>
 <p>Hire an AI developer instead of a prompt engineer when:</p>
 <ul>
 <li>The work involves retrieval (RAG), <a href="/blog/how-to-choose-ai-agent-framework/">agent orchestration</a>, or tool use. These need code, not just prompt craft.</li>

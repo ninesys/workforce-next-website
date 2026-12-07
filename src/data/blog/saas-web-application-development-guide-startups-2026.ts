@@ -11,7 +11,7 @@ const post: BlogPost = {
   tldr: "Building a SaaS web app as a startup in 2026 comes down to four decisions: stack, scope, timeline, and team. The stack most funded startups should default to is Next.js plus a typed backend (Node.js or Python FastAPI) plus PostgreSQL plus a managed auth provider, deployed on Vercel or Railway. Build the smallest thing that proves someone will pay, not the full vision. A first sellable version takes 8 to 16 weeks with 2 to 4 engineers. The most common failure is over-building the v1: multi-tenancy, billing tiers, SSO, and admin tooling you do not need until you have paying customers. This guide walks through each decision with realistic numbers and the specific tradeoffs that matter at the startup stage.",
   body: `<p>This is the guide we wish more first-time founders read before they spent six months and a seed round building the wrong SaaS. It covers the four decisions that actually determine whether your SaaS web application ships and sells: the tech stack, what to build first, how long it takes, and how to staff the build. Written for funded startup founders (pre-seed through Series A) who are technical enough to make decisions but want the honest version, not a vendor pitch.</p>
 
-<p>If you are at the idea stage and want the leanest possible path, our <a href="/blog/how-to-build-ai-mvp-4-weeks-offshore-developer/">build an AI MVP in 4 weeks</a> post is the faster read. If you want the enterprise version of this guide, see <a href="/blog/enterprise-web-application-development-complete-guide-2026/">enterprise web application development</a>. For who builds it, see <a href="/hire/fullstack-developers/">hire full stack developers</a> and <a href="/for/startups/">our startup engagement model</a>.</p>
+<p>If you are at the idea stage and want the leanest possible path, our <a href="/blog/how-to-build-ai-mvp-4-weeks-offshore-developer/">build an AI MVP in 4 weeks</a> post is the faster read. If you want the enterprise version of this guide, see <a href="/blog/enterprise-web-application-development-complete-guide-2026/">enterprise web application development</a>. For who builds it, see <a href="/hire/developers/#nodejs-react">hire full stack developers</a> and <a href="/for/startups/">our startup engagement model</a>.</p>
 
 <h2>What is SaaS web application development, and how is it different for startups?</h2>
 
@@ -166,7 +166,7 @@ const post: BlogPost = {
 <p>A SaaS MVP needs fewer people than founders expect. The core build team:</p>
 
 <ul>
-<li><strong>1 to 2 full stack engineers.</strong> The backbone. They build the core workflow front to back. For a small build, strong full stack generalists beat narrow specialists. See <a href="/hire/fullstack-developers/">hire full stack developers</a>.</li>
+<li><strong>1 to 2 full stack engineers.</strong> The backbone. They build the core workflow front to back. For a small build, strong full stack generalists beat narrow specialists. See <a href="/hire/developers/#nodejs-react">hire full stack developers</a>.</li>
 <li><strong>1 frontend-leaning engineer</strong> if your product is UI-heavy, to make the experience feel good without slowing the full stack folks down.</li>
 <li><strong>Product ownership</strong> from the founder or a product lead. This is not optional. Someone has to make the scope-cutting decisions every day.</li>
 <li><strong>Design</strong> as needed, often fractional or a template-plus-polish approach early. You do not need a full-time designer for an MVP.</li>

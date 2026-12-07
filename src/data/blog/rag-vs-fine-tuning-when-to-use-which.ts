@@ -16,7 +16,7 @@ const post: BlogPost = {
 <li><strong>You have a lot of documents.</strong> Tens of thousands of pages is trivial for a vector database, expensive for fine-tuning.</li>
 <li><strong>You need access control.</strong> Different users should see different documents. RAG can filter retrieval per user. Fine-tuning bakes everything into the model permanently.</li>
 </ul>
-<p>This is why most enterprise chatbot, support, and knowledge-assistant projects are RAG projects, not fine-tuning projects. The problem is almost always "the model does not know our stuff," not "the model does not write in our voice." If the retrieval layer needs to reach multiple live systems (a CRM, a ticketing tool, internal APIs) rather than a static document store, that is increasingly built as an <a href="/hire/mcp-developers/">MCP server</a> instead of a bespoke integration per source.</p>
+<p>This is why most enterprise chatbot, support, and knowledge-assistant projects are RAG projects, not fine-tuning projects. The problem is almost always "the model does not know our stuff," not "the model does not write in our voice." If the retrieval layer needs to reach multiple live systems (a CRM, a ticketing tool, internal APIs) rather than a static document store, that is increasingly built as an <a href="/hire/developers/#ai-developers">MCP server</a> instead of a bespoke integration per source.</p>
 
 <h2>Use fine-tuning when behavior is the bottleneck</h2>
 <p>Reach for fine-tuning when:</p>
@@ -36,7 +36,7 @@ const post: BlogPost = {
 
 <h2>When you need both</h2>
 <p>Mature enterprise AI systems often use both. Fine-tune the model on your domain's reasoning patterns and response style, then layer RAG on top to inject the current, user-specific knowledge. A legal AI assistant might fine-tune to reason like a contracts lawyer and retrieve the specific contract being reviewed. Neither approach alone would be as effective.</p>
-<p>This is the pattern we see most often in production deployments we work on through our dedicated <a href="/hire/rag-developers/">RAG</a> and <a href="/hire/ai-developers/">AI developer</a> engagements. Start with RAG. Measure where the model still fails on behavior, not knowledge. Then fine-tune selectively to close that gap. The framework layer is usually <a href="/blog/how-to-choose-ai-agent-framework/">LlamaIndex or LangChain</a> depending on how retrieval-heavy your system is.</p>
+<p>This is the pattern we see most often in production deployments we work on through our dedicated <a href="/hire/developers/#ai-developers">RAG</a> and <a href="/hire/developers/#ai-developers">AI developer</a> engagements. Start with RAG. Measure where the model still fails on behavior, not knowledge. Then fine-tune selectively to close that gap. The framework layer is usually <a href="/blog/how-to-choose-ai-agent-framework/">LlamaIndex or LangChain</a> depending on how retrieval-heavy your system is.</p>
 
 <h2>The cost reality</h2>
 <p>RAG is almost always cheaper to start. You avoid GPU training costs, you can iterate on your corpus in minutes, and you can switch underlying models easily when a better one ships. Fine-tuning locks you into the base model you trained on, and re-training is expensive enough that most teams do it once and hope it still works six months later. If you are building <a href="/blog/how-to-build-ai-mvp-4-weeks-offshore-developer/">an AI MVP on a tight timeline</a>, default to RAG unless you have a specific reason otherwise.</p>

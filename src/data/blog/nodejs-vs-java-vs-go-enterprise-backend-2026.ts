@@ -10,7 +10,7 @@ const post: BlogPost = {
   tldr: "Node.js wins for I/O-bound APIs, real-time, BFFs, and JavaScript-fluent teams. Java wins for the JVM ecosystem, single-process throughput, and large enterprise estates already on Spring or Quarkus. Go wins for low-latency systems, infra services, and CPU-bound workloads. Most enterprises end up with all three. The right question is which one fits the workload, not which one wins overall.",
   body: `<p>If you are picking a backend runtime in 2026, the practical shortlist is Node.js, Java, and Go. Python shows up for ML and data work, Rust for the latency-critical edges, but for general-purpose enterprise services these three carry most production traffic. This post is an honest comparison aimed at engineering leaders who already know how to write code and want a decision framework, not a feature list.</p>
 
-<p>If you have already decided on Node.js, jump to <a href="/hire/nodejs-developers/">our Node.js hiring page</a> or read <a href="/blog/nodejs-developer-role-enterprise-applications-2026/">the role of a Node.js developer in enterprise applications</a>.</p>
+<p>If you have already decided on Node.js, jump to <a href="/hire/developers/#nodejs-react">our Node.js hiring page</a> or read <a href="/blog/nodejs-developer-role-enterprise-applications-2026/">the role of a Node.js developer in enterprise applications</a>.</p>
 
 <h2>What are the real strengths of each runtime?</h2>
 
@@ -71,7 +71,7 @@ const post: BlogPost = {
 <li><strong>You want one runtime to do everything.</strong> The JVM handles APIs, batch, streams, and ML serving with one operational story.</li>
 </ul>
 
-<p>Modern Java with virtual threads in Project Loom narrows the I/O gap with Node.js significantly. Teams that switched to Node.js purely for concurrency are now reconsidering. If Java is the right call for your estate, see <a href="/hire/java-developers/">our Java hiring page</a> for how we screen for Spring Boot, Quarkus, and JVM depth.</p>
+<p>Modern Java with virtual threads in Project Loom narrows the I/O gap with Node.js significantly. Teams that switched to Node.js purely for concurrency are now reconsidering. If Java is the right call for your estate, see <a href="/hire/developers/#backend-developers">our Java hiring page</a> for how we screen for Spring Boot, Quarkus, and JVM depth.</p>
 
 <h2>When does Go win?</h2>
 
@@ -140,7 +140,7 @@ const post: BlogPost = {
 </tbody>
 </table>
 
-<p>Node.js keeps the widest, most affordable hiring pool of the three in India, which is part of why it remains the default choice for teams optimizing for speed of hiring alongside runtime fit. See our <a href="/hire/nodejs-developers/">Node.js hiring page</a> or the <a href="/blog/hire-nodejs-developers-from-india-2026/">India hiring guide</a> for specifics.</p>
+<p>Node.js keeps the widest, most affordable hiring pool of the three in India, which is part of why it remains the default choice for teams optimizing for speed of hiring alongside runtime fit. See our <a href="/hire/developers/#nodejs-react">Node.js hiring page</a> or the <a href="/blog/hire-nodejs-developers-from-india-2026/">India hiring guide</a> for specifics.</p>
 
 <h2>What are the best alternatives to Node.js for backend work?</h2>
 
@@ -178,7 +178,7 @@ const post: BlogPost = {
 
 <p>For enterprise teams hiring through us, the pattern is clear: Node.js for product backends, Go for infra services, Java when the existing estate demands it. Most placements we make are Node.js with TypeScript, and most senior Node.js engineers we screen also have working Go or Java they can call on when needed.</p>
 
-<p>If you want help scoping the runtime decision against your specific workload, talk to us. <a href="/hire/nodejs-developers/">Hire Node.js engineers</a> or <a href="/contact/">book a call</a> and we will walk through it with you.</p>`,
+<p>If you want help scoping the runtime decision against your specific workload, talk to us. <a href="/hire/developers/#nodejs-react">Hire Node.js engineers</a> or <a href="/contact/">book a call</a> and we will walk through it with you.</p>`,
   category: "engineering",
   categoryLabel: "Engineering",
   author: "Gaurav",

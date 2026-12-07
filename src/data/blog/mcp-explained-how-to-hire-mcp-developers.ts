@@ -44,7 +44,7 @@ const post: BlogPost = {
   <li><strong>Stay with a generalist AI developer when:</strong> your AI feature is a single LLM call with one or two simple tool calls bolted on, you have no plans to support multiple LLM clients, and the agent surface is not a product on its own.</li>
 </ul>
 
-<p>The line is roughly: are you building an integration layer, or are you building a feature? Integration layers benefit from the protocol; features can ship without it. We staff the integration cases through our dedicated <a href="/hire/mcp-developers/">MCP developers</a>, often paired with <a href="/hire/langchain-developers/">LangChain</a> or <a href="/hire/rag-developers/">RAG developers</a> for the agent loop and retrieval sides. For pure feature work, our <a href="/hire/ai-developers/">AI developers</a> are the right hire.</p>
+<p>The line is roughly: are you building an integration layer, or are you building a feature? Integration layers benefit from the protocol; features can ship without it. We staff the integration cases through our dedicated <a href="/hire/developers/#ai-developers">MCP developers</a>, often paired with <a href="/hire/developers/#ai-developers">LangChain</a> or <a href="/hire/developers/#ai-developers">RAG developers</a> for the agent loop and retrieval sides. For pure feature work, our <a href="/hire/developers/#ai-developers">AI developers</a> are the right hire.</p>
 
 <h2>What does an MCP developer actually build?</h2>
 
@@ -62,7 +62,7 @@ const post: BlogPost = {
   <li>Version compatibility as the spec evolves, including capability negotiation and graceful client downgrade paths.</li>
 </ul>
 
-<p>The full version of this list, with an opinionated take on each item, is on the <a href="/hire/mcp-developers/">hire MCP developers page</a>.</p>
+<p>The full version of this list, with an opinionated take on each item, is on the <a href="/hire/developers/#ai-developers">hire MCP developers page</a>.</p>
 
 <h2>How much does an MCP developer cost in 2026?</h2>
 
@@ -94,7 +94,7 @@ const post: BlogPost = {
 <ul>
   <li><strong>Claude Desktop and the Claude API</strong> support MCP natively and were the launch surface for the protocol.</li>
   <li><strong>Cursor and Windsurf</strong> have first-class MCP support for tool integration and resource access.</li>
-  <li><strong>Agent frameworks</strong> including <a href="/hire/langchain-developers/">LangChain</a>, LangGraph, and AutoGen have MCP adapters that let agents call MCP servers as part of their tool inventory.</li>
+  <li><strong>Agent frameworks</strong> including <a href="/hire/developers/#ai-developers">LangChain</a>, LangGraph, and AutoGen have MCP adapters that let agents call MCP servers as part of their tool inventory.</li>
   <li><strong>Several major dev tools</strong> added MCP integration in 2026 to let engineers query internal systems from inside their editor.</li>
   <li><strong>The OpenAI ecosystem</strong> has begun adopting compatible patterns through its function-calling and tool-use formats, though full MCP server compatibility is still uneven.</li>
 </ul>
@@ -111,7 +111,7 @@ const post: BlogPost = {
   <li><strong>Run it against Claude Desktop and at least one other client before considering it shipped.</strong> Two-client testing catches the cases where you accidentally relied on Claude-specific behavior. The post on <a href="/blog/how-to-choose-ai-agent-framework/">choosing an AI agent framework</a> is the companion read for the agent side of the stack.</li>
 </ol>
 
-<p>If you want to skip the bootstrap phase, our <a href="/hire/mcp-developers/">MCP developers</a> ship a production-ready first server in a 4 to 8 week build engagement. The deliverable is a tested server, an eval suite, deployment scripts, and documentation handed to your team so the engineering knowledge transfers.</p>
+<p>If you want to skip the bootstrap phase, our <a href="/hire/developers/#ai-developers">MCP developers</a> ship a production-ready first server in a 4 to 8 week build engagement. The deliverable is a tested server, an eval suite, deployment scripts, and documentation handed to your team so the engineering knowledge transfers.</p>
 
 <h2>Final word</h2>
 

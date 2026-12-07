@@ -14,7 +14,7 @@ const services = [
     tag: "WEB & MOBILE",
     title: "MERN Stack and Mobile App Development",
     line: "Full-stack web apps on React, Node.js, and MongoDB, plus native and cross-platform mobile builds. One extended team, every layer of the stack.",
-    href: "/hire/mobile-app-developers/",
+    href: "/hire/developers/#mobile-developers",
     cta: "Hire a web or mobile team",
     icon: (
       <svg viewBox="0 0 64 64" fill="none" aria-hidden="true" className="w-full h-full">

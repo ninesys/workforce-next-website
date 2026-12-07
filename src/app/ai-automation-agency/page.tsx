@@ -71,21 +71,21 @@ const services = [
     title: "AI Agents and Agentic Workflows",
     description:
       "We design and build multi-agent systems that handle real business tasks: lead research, document processing, customer support, internal ops. LangChain, CrewAI, AutoGen, custom orchestration.",
-    href: "/hire/ai-developers/",
+    href: "/hire/developers/#ai-developers",
     linkLabel: "Hire AI developers",
   },
   {
     title: "Workflow Automation",
     description:
       "We map your manual processes and replace the repetitive parts with reliable automated pipelines. Integrations across your CRM, helpdesk, data warehouse, and communication stack.",
-    href: "/hire/automation-consultants/",
+    href: "/hire/developers/",
     linkLabel: "Hire automation consultants",
   },
   {
     title: "Vibe-Code Hardening",
     description:
       "Audit and harden AI-generated codebases before they hit real users. Rate limiting, input validation, bot protection, secrets management, and architecture review. Audit-first, no rewrite unless the code demands it.",
-    href: "/hire/vibe-code-engineer/",
+    href: "/hire/developers/#nodejs-react",
     linkLabel: "Hire a vibe-code engineer",
   },
   {
@@ -413,7 +413,7 @@ export default function AIAutomationAgencyPage() {
             <Button href="/contact/" variant="white" size="lg">
               Book a discovery call
             </Button>
-            <Button href="/hire/ai-developers/" variant="outline" size="lg" className="border-white text-white hover:bg-white/10">
+            <Button href="/hire/developers/#ai-developers" variant="outline" size="lg" className="border-white text-white hover:bg-white/10">
               Hire AI developers
             </Button>
           </div>

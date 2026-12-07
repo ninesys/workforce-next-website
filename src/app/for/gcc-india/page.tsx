@@ -368,11 +368,11 @@ export default function GccIndiaPage() {
               enterprise engagement models
             </a>{" "}
             or hire{" "}
-            <a href="/hire/software-architects/" className="text-primary-500 hover:text-primary-600 font-bold underline">
+            <a href="/hire/developers/#architects" className="text-primary-500 hover:text-primary-600 font-bold underline">
               dedicated software architects
             </a>{" "}
             and{" "}
-            <a href="/hire/backend-engineers/" className="text-primary-500 hover:text-primary-600 font-bold underline">
+            <a href="/hire/developers/#backend-developers" className="text-primary-500 hover:text-primary-600 font-bold underline">
               backend engineers
             </a>{" "}
             directly. For how we structure engagements so they actually last, see{" "}

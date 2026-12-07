@@ -124,7 +124,7 @@ const post: BlogPost = {
 
 <p>We start every automation engagement with this exercise. We do not sell agents when automation will do, and we do not sell automation when documentation will do. The scoping call is free and the proposal includes the honest call on which of the three categories your work fits.</p>
 
-<p>For the engagement model, see <a href="/hire/automation-consultants/">our automation consultants page</a>. If you are weighing this against hiring a human instead, our <a href="/blog/ai-agent-vs-hiring-human-how-to-decide/">decision guide on AI agents vs hiring a human</a> covers that question directly. And if your category-defining buyer is now researching in AI search instead of Google, <a href="/blog/what-is-aeo-why-every-saas-needs-it-now/">our AEO post</a> covers why that matters.</p>
+<p>For the engagement model, see <a href="/ai-automation-agency/">our automation consultants page</a>. If you are weighing this against hiring a human instead, our <a href="/blog/ai-agent-vs-hiring-human-how-to-decide/">decision guide on AI agents vs hiring a human</a> covers that question directly. And if your category-defining buyer is now researching in AI search instead of Google, <a href="/blog/what-is-aeo-why-every-saas-needs-it-now/">our AEO post</a> covers why that matters.</p>
 
 <h2>Ready to scope the right one?</h2>
 

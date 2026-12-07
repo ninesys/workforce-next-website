@@ -10,7 +10,7 @@ import { siteMetadata, ogDefaults } from "@/data/siteMetadata";
 import { FAQ } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Hire Data Analysts & Engineers (Human or AI Agent)",
+  title: "Hire Data Analysts & Engineers or AI Agents",
   description:
     "Outsource AI development and data analytics. Hire human data analysts, data engineers, or an AI data agent to ship dashboards, pipelines, and decisions.",
   keywords: [
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     ...ogDefaults("/hire-data-analysts-engineers/"),
     images: ["/images/og-default.png"],
-    title: "Hire Data Analysts & Engineers (Human or AI Agent)",
+    title: "Hire Data Analysts & Engineers or AI Agents",
     description:
       "Outsource data analytics. Human analysts, data engineers, or AI agents on top of your warehouse.",
   },
@@ -300,7 +300,7 @@ export default function HireDataAnalystsEngineersPage() {
               AI developers who build AI models
             </a>{" "}
             when the pipelines feed a custom model. If you already know you want a dedicated data engineer rather than the full AI-or-human blend covered here, our{" "}
-            <a href="/hire/data-engineers/" className="text-primary-500 hover:text-primary-600 font-bold underline">
+            <a href="/hire/developers/" className="text-primary-500 hover:text-primary-600 font-bold underline">
               dedicated data engineers
             </a>{" "}
             page is the more direct path. For an ongoing, scaled extended team rather than a single hire, see our{" "}

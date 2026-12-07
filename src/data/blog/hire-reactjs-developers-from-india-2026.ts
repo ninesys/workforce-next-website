@@ -175,7 +175,7 @@ const post: BlogPost = {
 
 <p>For most growing companies the right shape is a small dedicated pod, not a single freelancer. A standard pod is two to four senior React engineers paired with a fractional engineering manager, working in your repo, your Slack, your sprint cadence. SethAI matches the engineers to your stack and team norms, and the manager owns standups, code review, and delivery quality. See <a href="/india-handled/">our managed offshore team page</a> for how that runs end to end.</p>
 
-<p>If you want the engineering manager to also own roadmap discipline and stakeholder reporting, layer a <a href="/hire/fractional-project-manager/">fractional project manager</a> on top. Most teams do not need a full-time PM in year one.</p>
+<p>If you want the engineering manager to also own roadmap discipline and stakeholder reporting, layer a <a href="/hire/developers/#architects">fractional project manager</a> on top. Most teams do not need a full-time PM in year one.</p>
 
 <h2>Frequently asked questions</h2>
 

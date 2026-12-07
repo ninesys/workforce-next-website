@@ -25,7 +25,7 @@ const post: BlogPost = {
 <li><strong>Filter-based isolation</strong>: All tenants share collections, but queries include tenant ID filters. Lowest cost, requires perfect filter implementation.</li>
 </ul>
 
-<p>Most <a href="/hire/rag-developers/">RAG developers we place</a> recommend collection-level isolation for enterprise clients. It provides strong boundaries without the operational overhead of managing hundreds of database instances.</p>
+<p>Most <a href="/hire/developers/#ai-developers">RAG developers we place</a> recommend collection-level isolation for enterprise clients. It provides strong boundaries without the operational overhead of managing hundreds of database instances.</p>
 
 <h2>How do you implement ACL-aware retrieval in practice?</h2>
 

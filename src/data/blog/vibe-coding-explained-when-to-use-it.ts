@@ -20,7 +20,7 @@ const post: BlogPost = {
 
 <h2>The hybrid approach most teams use</h2>
 <p>In practice, most of our teams use a mix. AI-assisted for scaffolding, tests, and boilerplate. Hand-crafted for business logic, security-sensitive code, and performance-critical paths. This gives you the speed benefit without the risk. It is worth noting that the developer still needs deep context about your product and industry to use these tools effectively, which is why <a href="/blog/ai-developer-interview-questions-what-to-ask/">screening for judgment, not just stack</a>, matters more than it looks like on paper.</p>
-<p>At Workforce Next, you choose the engineering style. We match developers who are comfortable with whichever approach you prefer. You can <a href="/hire/vibe-code-engineer/">hire a vibe code engineer</a> who already knows how to pair with AI tools, or go with a traditional <a href="/hire/product-engineers/">product engineer</a> who hand-crafts everything.</p>
+<p>At Workforce Next, you choose the engineering style. We match developers who are comfortable with whichever approach you prefer. You can <a href="/hire/developers/#nodejs-react">hire a vibe code engineer</a> who already knows how to pair with AI tools, or go with a traditional <a href="/hire/developers/#nodejs-react">product engineer</a> who hand-crafts everything.</p>
 
 <h2>How do you screen for a developer who is actually good at vibe coding?</h2>
 <p>The difference between a senior developer and a great vibe coder is not how fast they type a prompt. It is how critically they read what the AI gives back. Four signals we look for when matching vibe code engineers:</p>

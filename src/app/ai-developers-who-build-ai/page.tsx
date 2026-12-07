@@ -300,11 +300,11 @@ export default function AiDevelopersWhoBuildAiPage() {
               data analysts and data engineers
             </a>{" "}
             so the model trains on clean data. If you need engineers who wire AI into your product rather than build the models themselves, see{" "}
-            <a href="/hire/ai-developers/" className="text-primary-500 hover:text-primary-600 font-bold underline">
+            <a href="/hire/developers/#ai-developers" className="text-primary-500 hover:text-primary-600 font-bold underline">
               AI and agentic developers
             </a>{" "}
             instead. For a broader automation build across your ops, see our{" "}
-            <a href="/hire/automation-consultants/" className="text-primary-500 hover:text-primary-600 font-bold underline">
+            <a href="/ai-automation-agency/" className="text-primary-500 hover:text-primary-600 font-bold underline">
               automation consultants
             </a>.
           </p>

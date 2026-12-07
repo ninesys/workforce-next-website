@@ -8,9 +8,9 @@ import {
 } from "@/lib/jsonLd";
 
 export const metadata: Metadata = {
-  title: "How We Work",
+  title: "How We Work: Dedicated Developers and AI",
   description:
-    "How we deliver: product consulting, AI agents for operations, dedicated engineers and QA, and AEO/GEO organic growth. One discovery call, one partner, four delivery motions.",
+    "How we deliver: product consulting, AI agents, dedicated engineers and QA, and AEO/GEO growth. One discovery call, one partner, four delivery motions.",
   keywords: [
     "AI automation agency process",
     "how we work workforce next",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     ...ogDefaults("/how-we-work/"),
     images: [ogImageUrl("How We Work")],
-    title: "How We Work",
+    title: "How We Work: Dedicated Developers and AI Teams",
     description:
       "How we deliver our four services. One partner across the whole arc.",
   },

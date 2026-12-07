@@ -148,7 +148,7 @@ const post: BlogPost = {
 
 <p>The standard model is a managed mobile testing pod that plugs into your sprint cadence. SethAI matches the engineers to your stack (React Native, Flutter, native iOS, native Android), your CI tools (Bitrise, Codemagic, Fastlane, GitHub Actions), and your existing dev pod if you have one. The pod operates inside your Slack, your Jira or Linear, and your TestFlight and Play Console.</p>
 
-<p>If you also need cross-platform mobile developers, we staff that as a paired pod. See our <a href="/hire/qa-testers/">QA engineers page</a>, and the <a href="/hire/ios-developers/">iOS developer</a> and <a href="/hire/android-developers/">Android developer</a> pillars for engineering-side roles. The full managed offshore team operating model is documented on our <a href="/india-handled/">india-handled overview</a>.</p>
+<p>If you also need cross-platform mobile developers, we staff that as a paired pod. See our <a href="/hire/developers/#qa-engineers">QA engineers page</a>, and the <a href="/hire/developers/#mobile-developers">iOS developer</a> and <a href="/hire/developers/#mobile-developers">Android developer</a> pillars for engineering-side roles. The full managed offshore team operating model is documented on our <a href="/india-handled/">india-handled overview</a>.</p>
 
 <h2>Frequently asked questions</h2>
 

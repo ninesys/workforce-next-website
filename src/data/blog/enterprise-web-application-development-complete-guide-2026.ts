@@ -10,7 +10,7 @@ const post: BlogPost = {
   tldr: "Enterprise web application development in 2026 means building secure, scalable, multi-tenant systems with strong API contracts, observability, and compliance baked in. The default stack is Next.js or React on the front, Node.js (NestJS or Fastify) or Java on the API, PostgreSQL with Redis, Kubernetes or serverless for delivery. A real enterprise build needs a 6 to 10 person team for 4 to 9 months, with total cost varying widely depending on scope and team composition, and lives or dies on architecture decisions made in the first three weeks.",
   body: `<p>Enterprise web application development is the discipline of building web systems that hundreds or thousands of internal users, customers, and partners depend on every day. It is not the same as building a marketing site or a single-page SaaS demo. The constraints are different, the team shape is different, and the cost of cutting corners is much higher because real money, real compliance, and real users sit on top of what you ship.</p>
 
-<p>This guide walks through what enterprise web application development actually involves in 2026: the scope, the architecture, the stack, the team, the timeline, the cost, and the patterns that separate projects that ship from projects that get rewritten. If you need engineers for any of this, see <a href="/hire/fullstack-developers/">our full-stack developers</a>, <a href="/hire/backend-engineers/">backend engineers</a>, or <a href="/hire/nodejs-developers/">Node.js engineers</a>.</p>
+<p>This guide walks through what enterprise web application development actually involves in 2026: the scope, the architecture, the stack, the team, the timeline, the cost, and the patterns that separate projects that ship from projects that get rewritten. If you need engineers for any of this, see <a href="/hire/developers/#nodejs-react">our full-stack developers</a>, <a href="/hire/developers/#backend-developers">backend engineers</a>, or <a href="/hire/developers/#nodejs-react">Node.js engineers</a>.</p>
 
 <h2>What counts as an enterprise web application?</h2>
 
@@ -165,7 +165,7 @@ const post: BlogPost = {
 </tbody>
 </table>
 
-<p>If you do not have a fractional or full-time PM owning scope and stakeholders, your engineers will spend 30% of their time doing it badly. See <a href="/hire/fractional-project-manager/">fractional project manager</a> if you need that role without a full-time hire.</p>
+<p>If you do not have a fractional or full-time PM owning scope and stakeholders, your engineers will spend 30% of their time doing it badly. See <a href="/hire/developers/#architects">fractional project manager</a> if you need that role without a full-time hire.</p>
 
 <h2>How long does enterprise web application development actually take?</h2>
 
@@ -309,7 +309,7 @@ const post: BlogPost = {
 
 <p>We staff enterprise web application development teams from India for companies in the US, UK, EU, and APAC. Most placements are senior or lead engineers with 5 to 10 years of production experience across the stack. Common shapes are full pods (frontend, backend, DevOps, QA, PM) and individual specialists who slot into your existing team.</p>
 
-<p>If you are scoping an enterprise web app build or trying to staff one in flight, see our <a href="/hire/fullstack-developers/">full-stack developers</a>, <a href="/hire/backend-engineers/">backend engineers</a>, <a href="/hire/nodejs-developers/">Node.js engineers</a>, <a href="/hire/frontend-engineers/">frontend engineers</a>, or <a href="/hire/devops-engineers/">DevOps engineers</a>. Or <a href="/contact/">talk to us about your project</a> and we will help you scope team shape, timeline, and budget honestly.</p>`,
+<p>If you are scoping an enterprise web app build or trying to staff one in flight, see our <a href="/hire/developers/#nodejs-react">full-stack developers</a>, <a href="/hire/developers/#backend-developers">backend engineers</a>, <a href="/hire/developers/#nodejs-react">Node.js engineers</a>, <a href="/hire/developers/#nodejs-react">frontend engineers</a>, or <a href="/hire/developers/#devops-engineers">DevOps engineers</a>. Or <a href="/contact/">talk to us about your project</a> and we will help you scope team shape, timeline, and budget honestly.</p>`,
   category: "engineering",
   categoryLabel: "Engineering",
   author: "Gaurav",

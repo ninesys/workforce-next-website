@@ -10,7 +10,7 @@ const post: BlogPost = {
   tldr: "Enterprise Node.js developers own API design, real-time features, integration glue, and the BFF layer between frontend and downstream services. The strong ones default to TypeScript, reach for NestJS or Fastify when complexity earns it, and treat the event loop as a finite resource. Junior, mid, senior, and lead each have a specific scope. Hire to the scope, not to the buzzword.",
   body: `<p>An enterprise Node.js developer is the engineer who builds and runs the JavaScript-or-TypeScript backend that sits between your product, your data, and the rest of the world. They design APIs, ship real-time features, integrate third parties, run microservices, and own the BFF layer that powers your web and mobile clients. In 2026 this is one of the most common backend roles in the industry, and also one of the most misunderstood.</p>
 
-<p>This post lays out what these engineers actually do, how the seniority ladder works, and how to scope a hire so you do not end up with a generalist where you needed a specialist. If you are ready to hire, jump straight to <a href="/hire/nodejs-developers/">our Node.js hiring page</a> or read our <a href="/blog/hire-nodejs-developers-from-india-2026/">India hiring guide</a> for cost benchmarks.</p>
+<p>This post lays out what these engineers actually do, how the seniority ladder works, and how to scope a hire so you do not end up with a generalist where you needed a specialist. If you are ready to hire, jump straight to <a href="/hire/developers/#nodejs-react">our Node.js hiring page</a> or read our <a href="/blog/hire-nodejs-developers-from-india-2026/">India hiring guide</a> for cost benchmarks.</p>
 
 <h2>What is a Node.js developer in an enterprise context?</h2>
 
@@ -135,7 +135,7 @@ const post: BlogPost = {
 
 <p>We place pre-vetted Node.js engineers from India for enterprise teams in the US, UK, EU, and APAC. Every engineer is screened by SethAI for technical depth, async reasoning, and longevity, then by a human panel for the scenario you described in your brief. Most placements are senior or lead.</p>
 
-<p>If you want to see costs, sample profiles, and engagement models, start at <a href="/hire/nodejs-developers/">hire Node.js developers</a> or <a href="/contact/">talk to us about your role</a>. We typically ship a shortlist within 48 hours.</p>`,
+<p>If you want to see costs, sample profiles, and engagement models, start at <a href="/hire/developers/#nodejs-react">hire Node.js developers</a> or <a href="/contact/">talk to us about your role</a>. We typically ship a shortlist within 48 hours.</p>`,
   category: "engineering",
   categoryLabel: "Engineering",
   author: "Gaurav",

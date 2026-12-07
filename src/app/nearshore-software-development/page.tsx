@@ -12,7 +12,7 @@ import { FAQ } from "@/types";
 export const metadata: Metadata = {
   title: "Nearshore Software Development, India",
   description:
-    "India-based nearshore software development for US, UK, and EU clients. Dedicated engineering teams with 4+ hours daily overlap, matched to your stack and industry.",
+    "India-based nearshore software development for US, UK, and EU clients. Dedicated engineering teams with 4+ hours of daily overlap, matched to your stack.",
   keywords: [
     "nearshore software development companies",
     "nearshore software development india",
@@ -77,13 +77,13 @@ const services = [
     title: "AI agents and automation",
     description:
       "AI-native engineers who build production LLM applications, agentic workflows, and process automation, not just prototypes.",
-    href: "/hire/ai-developers/",
+    href: "/hire/developers/#ai-developers",
   },
   {
     title: "Vibe-code hardening",
     description:
       "Audit and harden AI-generated codebases before they face real traffic. Rate limiting, security, scalable architecture, in place, not rewritten.",
-    href: "/hire/vibe-code-engineer/",
+    href: "/hire/developers/#nodejs-react",
   },
   {
     title: "QA and software testing",

@@ -11,7 +11,7 @@ const post: BlogPost = {
 
 <p>Cross-platform mobile development is the practice of writing one codebase that ships to both iOS and Android stores, instead of maintaining two separate native apps. The three production-ready frameworks in 2026 are <a href="https://reactnative.dev/" rel="noopener">React Native</a>, <a href="https://flutter.dev/" rel="noopener">Flutter</a>, and Kotlin Multiplatform.</p>
 
-<p>If you already have iOS-only or Android-only pillar pages picked, see <a href="/hire/ios-developers/">our iOS developer hiring guide</a> and the <a href="/blog/android-app-developer-hiring-guide-2026/">Android hiring guide for 2026</a>. This post is the cross-platform companion: when one team and one codebase makes more sense than two.</p>
+<p>If you already have iOS-only or Android-only pillar pages picked, see <a href="/hire/developers/#mobile-developers">our iOS developer hiring guide</a> and the <a href="/blog/android-app-developer-hiring-guide-2026/">Android hiring guide for 2026</a>. This post is the cross-platform companion: when one team and one codebase makes more sense than two.</p>
 
 <h2>When should you hire cross-platform mobile developers?</h2>
 
@@ -72,7 +72,7 @@ const post: BlogPost = {
 
 <p>React Native is the safest default for most teams. It uses React and JavaScript or TypeScript, integrates with the broader React ecosystem (React Query, Zustand, Tailwind via NativeWind), and has the largest senior talent pool in India. The new architecture (Fabric renderer, TurboModules) closes most historical performance gaps.</p>
 
-<p>Hire React Native developers when your web team is already on React. The hiring market overlap is significant; many of the senior <a href="/hire/frontend-engineers/">React frontend engineers we place</a> can move into mobile work with one to two months of ramp-up.</p>
+<p>Hire React Native developers when your web team is already on React. The hiring market overlap is significant; many of the senior <a href="/hire/developers/#nodejs-react">React frontend engineers we place</a> can move into mobile work with one to two months of ramp-up.</p>
 
 <h3>Flutter</h3>
 
@@ -170,7 +170,7 @@ const post: BlogPost = {
 
 <p>The right shape for most growing companies is a small dedicated pod: two to three senior cross-platform engineers, paired with a fractional engineering manager who owns release cadence, code review, and App Store submission discipline. SethAI matches engineers to your stack (React Native vs Flutter vs KMP), your CI tools (Bitrise, Codemagic, Fastlane), and your deployment cadence.</p>
 
-<p>If you also need a mobile-specific testing team, that is a separate pod and we now staff it as a companion product. See our <a href="/hire/qa-testers/">QA engineers page</a>.</p>
+<p>If you also need a mobile-specific testing team, that is a separate pod and we now staff it as a companion product. See our <a href="/hire/developers/#qa-engineers">QA engineers page</a>.</p>
 
 <p>For the managed offshore team operating model end-to-end, see our <a href="/india-handled/">india-handled overview</a>.</p>
 

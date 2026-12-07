@@ -198,7 +198,7 @@ export default function QATestingServicesPage() {
             <Button href="/contact/?offer=qa-testing" size="lg">
               Start a QA engagement
             </Button>
-            <Button href="/hire/qa-testers/" variant="outline" size="lg">
+            <Button href="/hire/developers/#qa-engineers" variant="outline" size="lg">
               Hire a QA engineer
             </Button>
           </div>
@@ -339,7 +339,7 @@ export default function QATestingServicesPage() {
           </div>
           <p className="mt-6 text-sm text-dark-500 dark:text-dark-300">
             Looking to hire an individual QA engineer rather than a full engagement?{" "}
-            <a href="/hire/qa-testers/" className="text-primary-600 dark:text-primary-400 underline">
+            <a href="/hire/developers/#qa-engineers" className="text-primary-600 dark:text-primary-400 underline">
               See the QA hire page.
             </a>
           </p>
@@ -360,7 +360,7 @@ export default function QATestingServicesPage() {
             <Button href="/contact/?offer=qa-testing" variant="white" size="lg">
               Start a QA engagement
             </Button>
-            <Button href="/hire/qa-testers/" variant="outline" size="lg" className="border-white text-white hover:bg-white/10">
+            <Button href="/hire/developers/#qa-engineers" variant="outline" size="lg" className="border-white text-white hover:bg-white/10">
               Hire a QA engineer
             </Button>
           </div>

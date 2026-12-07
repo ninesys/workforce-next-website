@@ -18,7 +18,7 @@ import ConsultingPageTemplate, {
 export const metadata: Metadata = {
   title: "IT Consulting for Startups and Enterprises",
   description:
-    "Strategic IT consulting for startups to enterprises. Tech roadmaps, vendor selection, modernization, IT spend, and security posture.",
+    "Strategic IT consulting for startups to enterprises. Tech roadmaps, vendor selection, modernization, IT spend and security posture, led by senior engineers.",
   keywords: [
     "IT consulting",
     "IT consulting services",
