@@ -161,6 +161,10 @@ URLS=(
   # Cluster A-D blog posts
   "https://${HOST}/blog/one-partner-every-stack-why-horizontal-coverage-beats-multiple-vendors/"
   "https://${HOST}/blog/when-generalist-remote-engineer-beats-specialist/"
+  "https://${HOST}/blog/how-to-tell-when-your-team-needs-a-specialist-not-more-hands/"
+  "https://${HOST}/blog/real-cost-us-uk-developer-vs-dedicated-remote-engineer/"
+  "https://${HOST}/blog/fractional-engineering-what-it-means-when-it-beats-full-time-hire/"
+  "https://${HOST}/blog/why-us-uk-companies-adding-remote-engineers-instead-of-local-hires/"
   "https://${HOST}/blog/who-maintains-your-software-after-agency-leaves/"
   "https://${HOST}/blog/legacy-code-remote-engineer-takeover/"
   # Cluster E - healthcare

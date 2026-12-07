@@ -79,6 +79,10 @@ import whatToLookForLogisticsSoftwareDevelopmentCompany from "./blog/what-to-loo
 import aiInLogisticsWhereItEarnsItsKeep from "./blog/ai-in-logistics-where-it-earns-its-keep";
 import fleetManagementSoftwareDevelopmentDedicatedTeamVsVendor from "./blog/fleet-management-software-development-dedicated-team-vs-vendor";
 import supplyChainSoftwareDevelopmentScopeTeamLogisticsPlatform from "./blog/supply-chain-software-development-scope-team-logistics-platform";
+import howToTellWhenYourTeamNeedsASpecialistNotMoreHands from "./blog/how-to-tell-when-your-team-needs-a-specialist-not-more-hands";
+import realCostUsUkDeveloperVsDedicatedRemoteEngineer from "./blog/real-cost-us-uk-developer-vs-dedicated-remote-engineer";
+import fractionalEngineeringWhatItMeansWhenItBeatsFullTimeHire from "./blog/fractional-engineering-what-it-means-when-it-beats-full-time-hire";
+import whyUsUkCompaniesAddingRemoteEngineersInsteadOfLocalHires from "./blog/why-us-uk-companies-adding-remote-engineers-instead-of-local-hires";
 
 export type { BlogPost, BlogFAQ };
 
@@ -173,4 +177,8 @@ export const blogPosts: BlogPost[] = [
   aiInLogisticsWhereItEarnsItsKeep,
   fleetManagementSoftwareDevelopmentDedicatedTeamVsVendor,
   supplyChainSoftwareDevelopmentScopeTeamLogisticsPlatform,
+  howToTellWhenYourTeamNeedsASpecialistNotMoreHands,
+  realCostUsUkDeveloperVsDedicatedRemoteEngineer,
+  fractionalEngineeringWhatItMeansWhenItBeatsFullTimeHire,
+  whyUsUkCompaniesAddingRemoteEngineersInsteadOfLocalHires,
 ];
