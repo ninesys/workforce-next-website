@@ -187,6 +187,7 @@ Resources:
         IPV6Enabled: true
         PriceClass: PriceClass_200
         DefaultRootObject: index.html
+        # workforcenext.in names redirect to wfnext.com in the viewer-request function
         Aliases: !If [Domains, [wfnext.com, www.wfnext.com, workforcenext.in, www.workforcenext.in], !Ref "AWS::NoValue"]
         ViewerCertificate: !If
           - Domains
