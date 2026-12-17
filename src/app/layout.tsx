@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { DM_Sans } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import ThemeProvider from "@/components/ui/ThemeProvider";
@@ -126,7 +125,6 @@ document.head.appendChild(o)}initApollo();`,
           <main>{children}</main>
           <Footer />
         </ThemeProvider>
-        <Analytics />
         {/* Google Analytics (gtag.js) */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-NBV8ESR2JJ"

@@ -4,7 +4,7 @@ import { useState, FormEvent, useRef, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
 import Button from "@/components/ui/Button";
 
-const MAX_FILE_BYTES = 5 * 1024 * 1024; // 5 MB
+const MAX_FILE_BYTES = 4 * 1024 * 1024; // 4 MB
 const ALLOWED_EXT = [".pdf", ".doc", ".docx"];
 const ALLOWED_TYPES = [
   "application/pdf",
@@ -70,7 +70,7 @@ export default function CareersForm() {
 
   const validateFile = (file: File): string => {
     if (file.size > MAX_FILE_BYTES) {
-      return "Resume must be 5 MB or smaller.";
+      return "Resume must be 4 MB or smaller.";
     }
     const lower = file.name.toLowerCase();
     const extOk = ALLOWED_EXT.some((ext) => lower.endsWith(ext));
@@ -322,7 +322,7 @@ export default function CareersForm() {
               {fileName || "Click to attach your resume"}
             </p>
             <p className="mt-0.5 text-xs text-dark-400 dark:text-dark-400">
-              PDF, DOC, or DOCX. Max 5 MB.
+              PDF, DOC, or DOCX. Max 4 MB.
             </p>
           </div>
           {fileName && (

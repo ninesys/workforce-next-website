@@ -1,0 +1,39 @@
+name: Deploy to AWS
+
+on:
+  push:
+    branches: [main, aws-migration]
+  workflow_dispatch:
+
+permissions:
+  id-token: write # AWS login via OIDC, no stored keys
+  contents: read
+
+concurrency:
+  group: deploy-aws
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: us-east-1
+      - run: ./scripts/deploy-aws.sh
+        env:
+          S3_BUCKET: ${{ vars.S3_BUCKET }}
+          DISTRIBUTION_ID: ${{ vars.DISTRIBUTION_ID }}
+          LAMBDA_NAME: ${{ vars.LAMBDA_NAME }}
+      # Set the INDEXNOW_ENABLED repository variable to "true" once wfnext.com points at AWS
+      - if: github.ref_name == 'main' && vars.INDEXNOW_ENABLED == 'true'
+        run: node scripts/indexnow-submit.mjs

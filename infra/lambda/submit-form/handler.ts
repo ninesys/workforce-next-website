@@ -1,8 +1,4 @@
-import { NextResponse } from "next/server";
 import { SESv2Client, SendEmailCommand } from "@aws-sdk/client-sesv2";
-
-export const runtime = "nodejs";
-export const dynamic = "force-dynamic";
 
 const FORM_NAMES = ["contact", "careers", "gcc-bot"] as const;
 type FormName = (typeof FORM_NAMES)[number];
@@ -10,7 +6,7 @@ type FormName = (typeof FORM_NAMES)[number];
 const HONEYPOT_FIELD = "website";
 
 // Resume upload constraints
-const MAX_FILE_BYTES = 5 * 1024 * 1024; // 5 MB
+const MAX_FILE_BYTES = 4 * 1024 * 1024; // 4 MB (Lambda request payload limit is 6 MB after base64)
 const ALLOWED_RESUME_EXT = /\.(pdf|doc|docx)$/i;
 const ALLOWED_RESUME_TYPES = new Set([
   "application/pdf",
@@ -31,7 +27,7 @@ const isAllowedOrigin = (origin: string | null) => {
   try {
     const url = new URL(origin);
     if (ALLOWED_ORIGIN_HOSTS.has(url.hostname)) return true;
-    if (url.hostname.endsWith(".vercel.app")) return true;
+    if (url.hostname === process.env.TEST_HOST) return true;
     return false;
   } catch {
     return false;
@@ -278,7 +274,7 @@ const readPayload = async (
         if (key !== "resume") continue;
         if (value.size === 0) continue;
         if (value.size > MAX_FILE_BYTES) {
-          return { fields, parseError: "Resume must be 5 MB or smaller." };
+          return { fields, parseError: "Resume must be 4 MB or smaller." };
         }
         const lowerName = value.name.toLowerCase();
         const extOk = ALLOWED_RESUME_EXT.test(lowerName);
@@ -315,51 +311,51 @@ const readPayload = async (
   }
 };
 
-export async function POST(req: Request) {
+async function POST(req: Request) {
   const origin = req.headers.get("origin");
   if (!isAllowedOrigin(origin)) {
     console.warn("Blocked: bad origin", origin);
-    return NextResponse.json({ ok: true });
+    return Response.json({ ok: true });
   }
 
   const { fields, resume, parseError } = await readPayload(req);
   if (parseError) {
-    return NextResponse.json({ error: parseError }, { status: 400 });
+    return Response.json({ error: parseError }, { status: 400 });
   }
 
   // Honeypot
   const honeypot = fields[HONEYPOT_FIELD];
   if (typeof honeypot === "string" && honeypot.trim().length > 0) {
     console.warn("Blocked: honeypot tripped", honeypot.slice(0, 80));
-    return NextResponse.json({ ok: true });
+    return Response.json({ ok: true });
   }
   delete fields[HONEYPOT_FIELD];
 
   const formName = fields["form-name"];
   if (!formName || !FORM_NAMES.includes(formName as FormName)) {
-    return NextResponse.json({ error: "Unknown form" }, { status: 400 });
+    return Response.json({ error: "Unknown form" }, { status: 400 });
   }
   delete fields["form-name"];
 
   const email = fields.email?.trim();
   if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    return NextResponse.json({ error: "Valid email required" }, { status: 400 });
+    return Response.json({ error: "Valid email required" }, { status: 400 });
   }
 
   // Careers must include a resume
   if (formName === "careers" && !resume) {
-    return NextResponse.json(
+    return Response.json(
       { error: "Please attach your resume (PDF, DOC, or DOCX)." },
       { status: 400 },
     );
   }
 
-  const region = process.env.AWS_REGION;
+  const region = process.env.SES_REGION;
   const fromEmail = process.env.SES_FROM_EMAIL;
   const toEmail = process.env.SES_TO_EMAIL;
 
   if (!region || !fromEmail || !toEmail) {
-    return NextResponse.json(
+    return Response.json(
       { error: "Email service not configured" },
       { status: 500 },
     );
@@ -442,12 +438,32 @@ export async function POST(req: Request) {
 
   if (internalResult.status === "rejected") {
     console.error("SES internal send failed", internalResult.reason);
-    return NextResponse.json({ error: "Failed to send" }, { status: 502 });
+    return Response.json({ error: "Failed to send" }, { status: 502 });
   }
 
   if (ackResult.status === "rejected") {
     console.error("SES ack send failed", ackResult.reason);
   }
 
-  return NextResponse.json({ ok: true });
+  return Response.json({ ok: true });
+}
+
+// API Gateway HTTP API (payload v2) adapter
+export async function handler(event: {
+  headers: Record<string, string>;
+  body?: string;
+  isBase64Encoded?: boolean;
+}) {
+  const res = await POST(
+    new Request("https://wfnext.com/api/submit-form", {
+      method: "POST",
+      headers: event.headers,
+      body: Buffer.from(event.body ?? "", event.isBase64Encoded ? "base64" : "utf8"),
+    }),
+  );
+  return {
+    statusCode: res.status,
+    headers: { "content-type": "application/json" },
+    body: await res.text(),
+  };
 }

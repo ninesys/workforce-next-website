@@ -1,0 +1,261 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: wfnext.com - S3, CloudFront, form Lambda and GitHub deploy role (deploy in us-east-1)
+
+Parameters:
+  GitHubRepo: { Type: String, Default: ninesys/workforce-next-website }
+  CertificateArn: { Type: String, Default: "", Description: "Set together with AttachDomains=true at cutover" }
+  AttachDomains: { Type: String, Default: "false", AllowedValues: ["true", "false"] }
+  SesRegion: { Type: String, Default: us-east-2 }
+  SesFromEmail: { Type: String, Default: hello@workforcenext.in }
+  SesToEmail: { Type: String, Default: hello@workforcenext.in }
+  TestHost: { Type: String, Default: "", Description: "CloudFront domain allowed to post the forms before cutover" }
+
+Conditions:
+  Domains: !Equals [!Ref AttachDomains, "true"]
+
+Resources:
+  Bucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketName: !Sub "wfnext-website-${AWS::AccountId}"
+      PublicAccessBlockConfiguration: { BlockPublicAcls: true, BlockPublicPolicy: true, IgnorePublicAcls: true, RestrictPublicBuckets: true }
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault: { SSEAlgorithm: AES256 }
+
+  BucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref Bucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: cloudfront.amazonaws.com }
+            Action: s3:GetObject
+            Resource: !Sub "${Bucket.Arn}/*"
+            Condition:
+              StringEquals:
+                AWS:SourceArn: !Sub "arn:aws:cloudfront::${AWS::AccountId}:distribution/${Distribution}"
+
+  LambdaRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement: [{ Effect: Allow, Principal: { Service: lambda.amazonaws.com }, Action: sts:AssumeRole }]
+      ManagedPolicyArns: [arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole]
+      Policies:
+        - PolicyName: send-mail
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: [ses:SendEmail, ses:SendRawEmail]
+                Resource:
+                  - !Sub "arn:aws:ses:${SesRegion}:${AWS::AccountId}:identity/*"
+                  - !Sub "arn:aws:ses:${SesRegion}:${AWS::AccountId}:configuration-set/*"
+
+  FormFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: wfnext-submit-form
+      Runtime: nodejs22.x
+      Architectures: [arm64]
+      Handler: index.handler
+      Role: !GetAtt LambdaRole.Arn
+      Timeout: 15
+      MemorySize: 512
+      Environment:
+        Variables:
+          SES_REGION: !Ref SesRegion
+          SES_FROM_EMAIL: !Ref SesFromEmail
+          SES_TO_EMAIL: !Ref SesToEmail
+          TEST_HOST: !Ref TestHost
+      # Placeholder; the pipeline uploads the real bundle
+      Code:
+        ZipFile: "exports.handler = async () => ({ statusCode: 503 });"
+
+  Api:
+    Type: AWS::ApiGatewayV2::Api
+    Properties: { Name: wfnext-forms, ProtocolType: HTTP }
+  Integration:
+    Type: AWS::ApiGatewayV2::Integration
+    Properties: { ApiId: !Ref Api, IntegrationType: AWS_PROXY, IntegrationUri: !GetAtt FormFunction.Arn, PayloadFormatVersion: "2.0" }
+  Route:
+    Type: AWS::ApiGatewayV2::Route
+    Properties: { ApiId: !Ref Api, RouteKey: "POST /api/submit-form", Target: !Sub "integrations/${Integration}" }
+  Stage:
+    Type: AWS::ApiGatewayV2::Stage
+    Properties:
+      ApiId: !Ref Api
+      StageName: $default
+      AutoDeploy: true
+      DefaultRouteSettings: { ThrottlingRateLimit: 5, ThrottlingBurstLimit: 10 }
+  ApiPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref FormFunction
+      Action: lambda:InvokeFunction
+      Principal: apigateway.amazonaws.com
+      SourceArn: !Sub "arn:aws:execute-api:${AWS::Region}:${AWS::AccountId}:${Api}/*"
+
+  ViewerRequest:
+    Type: AWS::CloudFront::Function
+    Properties:
+      Name: wfnext-viewer-request
+      AutoPublish: true
+      FunctionConfig: { Comment: redirects and clean URLs, Runtime: cloudfront-js-2.0 }
+      FunctionCode: |
+        // CloudFront Function (cloudfront-js-2.0): host and legacy redirects, clean URLs.
+        var EXACT={"/how-to-hire-developers-in-india":"/hire/developers/","/hire-ai-developers":"/hire/developers/","/hire-dedicated-developers":"/hire/developers/","/hire-mobile-app-developers":"/hire/developers/","/hire-software-developers-india":"/hire/developers/","/hire-software-testers":"/hire/developers/","/hire-an-ai-developer":"/hire/developers/","/hire-dedicated-llm-developers":"/hire/developers/","/hire-android-developer":"/hire/developers/","/hire-unity-developer":"/hire/developers/","/how-to-hire-mobile-app-developers":"/hire/developers/","/it-staffing-companies-in-india":"/hire/developers/","/cost-to-hire-a-software-developer":"/hire/developers/","/how-to-hire-a-full-stack-developer":"/hire/developers/","/hire-python-developers":"/hire/developers/","/hire-react-developers":"/hire/developers/","/hire-remote-developers":"/hire/developers/","/hire-specialized-developers":"/hire/developers/","/complete-guide-to-hiring-developers":"/hire/developers/","/hire-data-and-ai-experts":"/hire/developers/","/hire-frontend-developers":"/hire/developers/","/ai-native-india":"/india-handled/","/not-another-body-shop":"/why-teams-stay/","/cost-of-switching":"/blog/dedicated-developer-vs-freelancer-vs-agency-total-cost/","/context-continuity-guarantee":"/how-we-work/","/pricing.html":"/","/clients.html":"/","/contact.html":"/contact/","/workforce-analytics.html":"/","/employee-productivity-analytics.html":"/","/how-employee-monitoring-works.html":"/","/about.html":"/","/privacy-policy.html":"/privacy-policy/","/terms.html":"/terms-of-use/","/cancellation-refund.html":"/terms-of-use/","/careers.html":"/careers/","/book-demo.html":"/contact/","/features.html":"/","/security.html":"/","/use-cases.html":"/","/blog.html":"/blog/","/employeemonitoring-faq.html":"/faq/","/workforce-analytics-software.html":"/","/fieldforce-analytics-software.html":"/","/time-tracking-software.html":"/","/why-workforce-next.html":"/why-teams-stay/","/task-management.html":"/","/labs.html":"/","/employee-monitoring.html":"/","/topics/monitoring.html":"/","/topics/automated-timesheets.html":"/","/topics/productivity-analytics.html":"/","/topics/workforce-analytics.html":"/","/topics/dlp.html":"/","/topics/how-to-create-work-culture.html":"/blog/","/topics/sofware.html":"/","/blog/ai-driven-soil-testing-spectroscopy-iot":"/blog/","/blog/convert-electronic-product-to-iot-smart-device":"/blog/","/blog/how-to-hire-developers-in-india":"/blog/dedicated-developer-vs-freelancer-vs-agency-total-cost/","/blog/why-enterprise-ai-projects-fail":"/blog/","/blog/agentic-ai-vs-traditional-automation":"/blog/vibe-coding-explained-when-to-use-it/","/blog/workflow-automation-upgrade-signs":"/blog/","/blog/iot-platform-vendor-lock-in":"/blog/","/blog/real-time-analytics-manufacturing":"/blog/","/blog/hidden-cost-legacy-integration":"/blog/dedicated-developer-vs-freelancer-vs-agency-total-cost/","/blog/best-ai-developer-matching-tools-2026":"/blog/toptal-vs-andela-vs-turing-vs-workforcenext-comparison-2026/","/blog/context-first-matching-why-tech-stack-is-not-enough":"/blog/ai-developer-interview-questions-what-to-ask/","/blog/how-does-ai-developer-matching-actually-work":"/for/startups/","/blog/real-cost-of-switching-tech-partners":"/blog/dedicated-developer-vs-freelancer-vs-agency-total-cost/","/blog/10-workflows-every-staffing-agency-should-automate-2026":"/hire/developers/","/blog/automate-bullhorn-with-n8n-staffing-agency-guide":"/hire/developers/","/blog/automate-staffing-agency-with-n8n-case-study-2026":"/hire/developers/","/blog/bullhorn-jobadder-crelate-automation-comparison-2026":"/hire/developers/","/blog/recruiter-admin-cost-calculator-2026":"/hire/developers/","/blog/ai-workflow-automation-fleet-companies-2026":"/hire/developers/","/blog/logistics-3pl-tech-challenges-2026":"/hire/developers/","/blog/osrm-vs-google-maps-vs-mapbox-routing-engine-2026":"/hire/developers/","/blog/route-optimization-algorithms-3pl-fleet-platforms":"/hire/developers/","/blog/hr-document-automation-small-business-2026":"/hire/developers/","/blog/page2":"/blog/","/blog/page4":"/blog/","/blog/expressjs-vs-nestjs-fastify":"/blog/expressjs-vs-fastify-vs-nestjs-2026/","/blog/nodejs-vs-java-go-enterprise-backend-2026":"/blog/nodejs-vs-java-vs-go-enterprise-backend-2026/","/blog/vibe-coding-explained-when-to-use-it-and-when-to-avoid-it":"/blog/vibe-coding-explained-when-to-use-it/","/blog/stealth-employee-monitoring-software":"/blog/","/blog/software-to-monitor-employees-working-from-home":"/blog/","/blog/screen-monitoring-software":"/blog/","/blog/top-employee-monitoring-tools":"/blog/","/cloud-and-devops":"/","/software-development-services":"/","/data-engineering-and-analytics":"/","/ai-and-machine-learning":"/","/quality-assurance-and-testing":"/","/current-jobs":"/careers/","/job-openings":"/careers/","/screen-monitoring-software":"/","/top-employee-monitoring-tools":"/","/products/employee-productivity-intelligence":"/","/software-to-monitor-employees-working-from-home":"/","/stealth-employee-monitoring-software":"/","/best-employee-monitoring-software":"/","/terms-and-conditions":"/terms-of-use/","/automation-consulting":"/","/software-maintenance-services":"/","/software-consulting":"/","/home":"/","/feed":"/","/products/seth-ai-recruiter":"/","/ai-sdr-outreach":"/ai-automation-agency/","/ai-agent-customer-support":"/ai-automation-agency/","/ai-agent-finance-ops":"/ai-automation-agency/","/ai-agent-internal-ops":"/ai-automation-agency/","/ai-agent-hr-recruiting":"/ai-automation-agency/","/blog/which-customer-support-tickets-to-automate-first":"/ai-automation-agency/","/blog/which-finance-ops-tasks-to-automate-first":"/ai-automation-agency/","/blog/which-internal-ops-tasks-to-automate-first":"/ai-automation-agency/","/blog/ai-agent-vs-hiring-human-how-to-decide":"/blog/"};
+        var PREFIX=[["/services","/"],["/topics","/"],["/blogs","/blog/"],["/blog/category","/blog/"],["/blog/page","/blog/"],["/category","/blog/"],["/author","/blog/"],["/jobs","/careers/"],["/assets/downloadble","/"]];
+
+        function redirect(to, qs, code) {
+          var q = [];
+          for (var k in qs) {
+            var vals = qs[k].multiValue || [qs[k]];
+            for (var i = 0; i < vals.length; i++) q.push(vals[i].value === '' ? k : k + '=' + vals[i].value);
+          }
+          if (q.length) to += '?' + q.join('&');
+          return { statusCode: code, statusDescription: 'Moved Permanently', headers: { location: { value: to } } };
+        }
+
+        function handler(event) {
+          var req = event.request;
+          var uri = req.uri;
+          var qs = req.querystring;
+          var host = req.headers.host.value;
+
+          if (host === 'www.wfnext.com' || host === 'workforcenext.in' || host === 'www.workforcenext.in') {
+            return redirect('https://wfnext.com' + uri, qs, 301);
+          }
+          if (uri.indexOf('/_next/') === 0) return req;
+          // Old dynamic share-image URLs that may still be cached by social sites
+          if (uri === '/api/og') return redirect('/images/og-default.png', {}, 301);
+
+          if (uri.slice(-3) === '.md' && uri.indexOf('/md/') !== 0) {
+            req.uri = '/md' + uri.slice(0, -3);
+            return req;
+          }
+
+          var key = uri.length > 1 && uri.slice(-1) === '/' ? uri.slice(0, -1) : uri;
+          if (EXACT.hasOwnProperty(key)) return redirect(EXACT[key], qs, 308);
+          if (key.indexOf('/hire/') === 0 && key !== '/hire/developers' && key.indexOf('.') === -1) {
+            return redirect('/hire/developers/', qs, 308);
+          }
+          for (var i = 0; i < PREFIX.length; i++) {
+            var p = PREFIX[i][0];
+            if (key === p || key.indexOf(p + '/') === 0) return redirect(PREFIX[i][1], qs, 308);
+          }
+          if (key.slice(-5) === '/feed') return redirect('/', qs, 308);
+
+          if (uri.slice(-1) === '/') req.uri = uri + 'index.html';
+          else if (uri.indexOf('/md/') !== 0 && uri.indexOf('/.well-known/') !== 0 && uri.slice(uri.lastIndexOf('/')).indexOf('.') === -1) {
+            return redirect(uri + '/', qs, 308);
+          }
+          return req;
+        }
+
+  SecurityHeaders:
+    Type: AWS::CloudFront::ResponseHeadersPolicy
+    Properties:
+      ResponseHeadersPolicyConfig:
+        Name: wfnext-security-headers
+        SecurityHeadersConfig:
+          FrameOptions: { FrameOption: DENY, Override: true }
+          ContentTypeOptions: { Override: true }
+          ReferrerPolicy: { ReferrerPolicy: strict-origin-when-cross-origin, Override: true }
+          StrictTransportSecurity: { AccessControlMaxAgeSec: 63072000, Override: true }
+        CustomHeadersConfig:
+          Items: [{ Header: Permissions-Policy, Value: "camera=(), microphone=(), geolocation=()", Override: true }]
+
+  Oac:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig: { Name: wfnext-website, OriginAccessControlOriginType: s3, SigningBehavior: always, SigningProtocol: sigv4 }
+
+  Distribution:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        Comment: wfnext.com website
+        HttpVersion: http2and3
+        IPV6Enabled: true
+        PriceClass: PriceClass_200
+        DefaultRootObject: index.html
+        Aliases: !If [Domains, [wfnext.com, www.wfnext.com, workforcenext.in, www.workforcenext.in], !Ref "AWS::NoValue"]
+        ViewerCertificate: !If
+          - Domains
+          - { AcmCertificateArn: !Ref CertificateArn, SslSupportMethod: sni-only, MinimumProtocolVersion: TLSv1.2_2021 }
+          - { CloudFrontDefaultCertificate: true }
+        Origins:
+          - Id: s3
+            DomainName: !GetAtt Bucket.RegionalDomainName
+            OriginAccessControlId: !Ref Oac
+            S3OriginConfig: {}
+          - Id: api
+            DomainName: !Sub "${Api}.execute-api.${AWS::Region}.amazonaws.com"
+            CustomOriginConfig: { OriginProtocolPolicy: https-only, OriginSSLProtocols: [TLSv1.2] }
+        DefaultCacheBehavior:
+          TargetOriginId: s3
+          ViewerProtocolPolicy: redirect-to-https
+          Compress: true
+          CachePolicyId: 658327ea-f89d-4fab-a63d-7e88639e58f6 # CachingOptimized
+          ResponseHeadersPolicyId: !Ref SecurityHeaders
+          FunctionAssociations:
+            - { EventType: viewer-request, FunctionARN: !GetAtt ViewerRequest.FunctionARN }
+        CacheBehaviors:
+          - PathPattern: /api/submit-form*
+            TargetOriginId: api
+            ViewerProtocolPolicy: https-only
+            AllowedMethods: [GET, HEAD, OPTIONS, PUT, POST, PATCH, DELETE]
+            CachePolicyId: 4135ea2d-6df8-44a3-9df3-4b5a84be39ad # CachingDisabled
+            OriginRequestPolicyId: b689b0a8-53d0-40ab-baf2-68738e2966ac # AllViewerExceptHostHeader
+        CustomErrorResponses:
+          - { ErrorCode: 403, ResponseCode: 404, ResponsePagePath: /404.html, ErrorCachingMinTTL: 60 }
+          - { ErrorCode: 404, ResponseCode: 404, ResponsePagePath: /404.html, ErrorCachingMinTTL: 60 }
+
+  GitHubOidc:
+    Type: AWS::IAM::OIDCProvider
+    Properties:
+      Url: https://token.actions.githubusercontent.com
+      ClientIdList: [sts.amazonaws.com]
+
+  DeployRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: wfnext-website-deploy
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Federated: !Ref GitHubOidc }
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals: { "token.actions.githubusercontent.com:aud": sts.amazonaws.com }
+              StringLike:
+                "token.actions.githubusercontent.com:sub":
+                  - !Sub "repo:${GitHubRepo}:ref:refs/heads/main"
+                  - !Sub "repo:${GitHubRepo}:ref:refs/heads/aws-migration"
+      Policies:
+        - PolicyName: deploy
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - { Effect: Allow, Action: s3:ListBucket, Resource: !GetAtt Bucket.Arn }
+              - { Effect: Allow, Action: [s3:PutObject, s3:DeleteObject, s3:GetObject], Resource: !Sub "${Bucket.Arn}/*" }
+              - { Effect: Allow, Action: lambda:UpdateFunctionCode, Resource: !GetAtt FormFunction.Arn }
+              - Effect: Allow
+                Action: cloudfront:CreateInvalidation
+                Resource: !Sub "arn:aws:cloudfront::${AWS::AccountId}:distribution/${Distribution}"
+
+Outputs:
+  BucketName: { Value: !Ref Bucket }
+  DistributionId: { Value: !Ref Distribution }
+  DistributionDomain: { Value: !GetAtt Distribution.DomainName }
+  LambdaName: { Value: !Ref FormFunction }
+  DeployRoleArn: { Value: !GetAtt DeployRole.Arn }

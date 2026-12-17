@@ -1,5 +1,7 @@
 import { MetadataRoute } from "next";
 
+export const dynamic = "force-static";
+
 export default function robots(): MetadataRoute.Robots {
   // Block all crawlers on preview domain — only production should be indexed
   if (process.env.NEXT_PUBLIC_SITE_URL?.includes("preview.wfnext.com") || process.env.NEXT_PUBLIC_SITE_URL?.includes("preview.workforcenext.in")) {
